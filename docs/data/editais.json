@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-11-28T13:58:45-03:00",
+  "atualizado_em": "2026-11-29T14:00:27-03:00",
   "editais": [
     {
       "titulo": "EDITAL DPI/DEX/DPG/DEG Nº 003/2026",
-      "resumo": "A página lista apenas o título e o link do edital, sem resumo, objeto, prazo ou valor descritos no texto fornecido.",
+      "resumo": "Edital conjunto de decanatos da UnB (pesquisa, extensão, pós-graduação e graduação); sem descrição do objeto no texto disponível.",
       "prazo": "2026-03-27",
       "valor": null,
       "link": "https://dpi.unb.br/editais/editais2026/158-edital003-2026",
@@ -448,57 +448,6 @@
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
-      "titulo": "Edital nº 009/2026 (CONDER – Companhia de Desenvolvimento Urbano da Bahia)",
-      "resumo": "Pregão eletrônico para serviços contábeis, financeiros e tributários de equiparação de plano de contas conforme Reforma Tributária, usando o sistema FIPLAN do Estado da Bahia.",
-      "prazo": "2026-12-01",
-      "valor": "R$ 1.325.000,00",
-      "link": "https://pncp.gov.br/app/editais/13937032000160/2026/3098",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Serviço de consultoria contábil/tributária para órgão da Bahia; sem ligação com nenhum perfil.",
-      "id": "3be24e049aab",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
-      "titulo": "Edital nº 0162026/2026 (SIMEPAR/Sistema Meteorológico do Paraná)",
-      "resumo": "Pregão eletrônico para licenciamento da solução SAP Business One Cloud (SAP B1) para o SIMEPAR.",
-      "prazo": "2026-12-01",
-      "valor": "R$ 131.460,24",
-      "link": "https://pncp.gov.br/app/editais/19899556000190/2026/13",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licenciamento de ERP SAP para órgão do PR; não há perfil fornecedor de ERP.",
-      "id": "4e776e1ee576",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
-      "titulo": "Edital nº 154/2026 (Prefeitura de Senador Firmino/MG)",
-      "resumo": "Pregão eletrônico municipal para aquisição de ferramentas, EPIs, materiais de construção e equipamentos operacionais para a Secretaria de Obras.",
-      "prazo": "2026-12-01",
-      "valor": "R$ 3.892.750,91",
-      "link": "https://pncp.gov.br/app/editais/18128231000140/2026/165",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Compra de materiais/ferramentas para obras municipais em MG; fora do escopo dos perfis.",
-      "id": "e853c3fd34a7",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
       "titulo": "Edital nº 37/2026 (Uniflor/PR)",
       "resumo": "Licença de uso de sistema integrado de gestão municipal para Poder Executivo, Legislativo e Fundo de Previdência de Uniflor/PR.",
       "prazo": "2026-12-01",
@@ -550,23 +499,6 @@
       "primeiro_visto": "2026-11-23T17:20:30-03:00"
     },
     {
-      "titulo": "Edital nº 78/2026 (Prefeitura de Senador Firmino/MG)",
-      "resumo": "Pregão eletrônico (registro de preços) municipal, objeto equivalente ao Edital 154/2026, para ferramentas, EPIs e materiais de construção da Secretaria de Obras.",
-      "prazo": "2026-12-01",
-      "valor": "R$ 3.892.750,91",
-      "link": "https://pncp.gov.br/app/editais/18128231000140/2026/163",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Mesmo objeto do Edital 154/2026 (ferramentas/materiais de obras) em outro número; fora do escopo dos perfis.",
-      "id": "74ea84bf6895",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
       "titulo": "Edital nº 92/2026 – Município de São Vicente/SP",
       "resumo": "Pregão eletrônico para locação de veículos com sistema de gestão de frota para a SEDOS e Guarda Civil de São Vicente/SP.",
       "prazo": "2026-12-01",
@@ -582,6 +514,23 @@
       "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
       "categoria": "licitacao",
       "primeiro_visto": "2026-11-23T17:20:30-03:00"
+    },
+    {
+      "titulo": "Pregão Eletrônico nº 0162026/2026 — SIMEPAR/PR",
+      "resumo": "Fornecimento de licenças da solução SAP Business One Cloud (ERP SAP B1), incluindo gerenciamento do licenciamento, para o Sistema Meteorológico do Paraná.",
+      "prazo": "2026-12-01",
+      "valor": "R$ 131.460,24",
+      "link": "https://pncp.gov.br/app/editais/19899556000190/2026/13",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação de órgão estadual (PR) para licenças de ERP comercial (SAP B1); fora do DF e sem foco em IA/geotecnologia, fintech ou alimentação.",
+      "id": "904160c1ad49",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Subvenção Descentralizada Seleção de Parceiros em Fluxo Contínuo - Pró Amazônia Empreende",
@@ -602,7 +551,7 @@
     },
     {
       "titulo": "Chamada Transnacional Conjunta - FOREST 2026",
-      "resumo": "Chamada de cooperação internacional voltada a projetos conjuntos de pesquisa na área de florestas (FOREST), articulada pelo CONFAP com agências de fomento parceiras no exterior.",
+      "resumo": "Chamada transnacional conjunta de cooperação internacional em pesquisa sobre florestas, voltada a equipes de pesquisa articuladas por agências de fomento participantes.",
       "prazo": "2026-12-02",
       "valor": null,
       "link": "https://confap.org.br/pt/editais/119/chamada-transnacional-conjunta-forest-2026",
@@ -700,23 +649,6 @@
       "primeiro_visto": "2026-11-23T17:20:30-03:00"
     },
     {
-      "titulo": "Edital nº 166/2026 (Prefeitura de Tangará/SC)",
-      "resumo": "Pregão eletrônico (registro de preços) para fornecimento de materiais elétricos para manutenção de edificações municipais em Tangará/SC.",
-      "prazo": "2026-12-04",
-      "valor": "R$ 509.621,08",
-      "link": "https://pncp.gov.br/app/editais/82827999000101/2026/67",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Compra de materiais elétricos para prefeitura de SC; sem relação com nenhum perfil.",
-      "id": "3e84de83edad",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
       "titulo": "Edital nº 26/2026 – Município de Santa Cecília/PB",
       "resumo": "Pregão eletrônico para locação de licenças de sistema de gestão pública municipal em Santa Cecília/PB.",
       "prazo": "2026-12-04",
@@ -785,23 +717,6 @@
       "primeiro_visto": "2026-11-23T17:20:30-03:00"
     },
     {
-      "titulo": "Edital nº 10/2026 (Comando da Marinha – Estação Naval do Rio Grande)",
-      "resumo": "Pregão eletrônico federal para serviços de elétrica e locação de geradores para a Marinha do Brasil (RS).",
-      "prazo": "2026-12-07",
-      "valor": "R$ 8.960.011,67",
-      "link": "https://pncp.gov.br/app/editais/00394502000144/2026/13104",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Serviço de elétrica/geradores para a Marinha, sem relação com nenhum dos quatro perfis.",
-      "id": "86f69501b20b",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
       "titulo": "Edital nº 27/2026 – ICMBio (Gerência Regional Centro-Oeste, Goiânia/GO)",
       "resumo": "Pregão eletrônico para contratação de serviço de gerenciamento de frota e apoio administrativo com dedicação exclusiva de mão de obra para o ICMBio em Goiás.",
       "prazo": "2026-12-07",
@@ -817,23 +732,6 @@
       "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
       "categoria": "licitacao",
       "primeiro_visto": "2026-11-23T17:20:30-03:00"
-    },
-    {
-      "titulo": "Edital nº 31/2026 (Prefeitura de Bom Jardim/RJ)",
-      "resumo": "Pregão eletrônico municipal para solução ERP em SaaS/nuvem, visando gestão pública integrada.",
-      "prazo": "2026-12-07",
-      "valor": "R$ 1.263.078,36",
-      "link": "https://pncp.gov.br/app/editais/28561041000176/2026/46",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Compra de ERP para município do RJ; não há perfil fornecedor de ERP.",
-      "id": "c25cd6cdcbfd",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
     },
     {
       "titulo": "Edital nº 6/2026 (CISCOMCAM - Campo Mourão/PR)",
@@ -868,6 +766,23 @@
       "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
+    },
+    {
+      "titulo": "Pregão Eletrônico nº 31/2026 — Município de Bom Jardim/RJ",
+      "resumo": "Solução integrada de gestão pública tipo ERP em SaaS/nuvem para a prefeitura de Bom Jardim/RJ.",
+      "prazo": "2026-12-07",
+      "valor": "R$ 1.263.078,36",
+      "link": "https://pncp.gov.br/app/editais/28561041000176/2026/46",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação municipal (RJ) para ERP de gestão pública; fora do DF e sem relação com os perfis.",
+      "id": "bce248310fd4",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "COOPERAMAIS Tecnologia - ICT",
@@ -910,23 +825,6 @@
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
-      "titulo": "Edital nº 000056-/2026 (Prefeitura de Tuneiras do Oeste/PR)",
-      "resumo": "Pregão eletrônico municipal para licenciamento de plataforma de ERP governamental em nuvem (cloud computing).",
-      "prazo": "2026-12-08",
-      "valor": "R$ 469.180,00",
-      "link": "https://pncp.gov.br/app/editais/76247329000113/2026/100",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Compra de ERP para município do PR; não há perfil fornecedor de ERP.",
-      "id": "c013e810329b",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
       "titulo": "Edital nº PCP 3/2026 (Seara/SC)",
       "resumo": "Licença SaaS de sistema integrado de gestão legislativa e administrativa para a Câmara Municipal de Seara/SC.",
       "prazo": "2026-12-08",
@@ -942,6 +840,23 @@
       "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
+    },
+    {
+      "titulo": "Pregão Eletrônico nº 000056/2026 — Município de Tuneiras do Oeste/PR",
+      "resumo": "Licenciamento de uso de software de gestão pública (plataforma ERP governamental) em nuvem para a prefeitura de Tuneiras do Oeste/PR.",
+      "prazo": "2026-12-08",
+      "valor": "R$ 469.180,00",
+      "link": "https://pncp.gov.br/app/editais/76247329000113/2026/103",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação municipal (PR) para ERP governamental; fora do DF e sem ligação temática com os perfis.",
+      "id": "bed01b1fc8e2",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Edital nº 00026626/2026 – Município de São João del Rei/MG",
@@ -1012,8 +927,8 @@
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
-      "titulo": "Edital nº PCE 373/2026 (Prefeitura de Rio do Sul/SC)",
-      "resumo": "Pregão eletrônico municipal para fornecimento de solução ERP nativa web, hospedada em nuvem, sem limitação de usuários, para o município e entidades vinculadas.",
+      "titulo": "Pregão Eletrônico PCE nº 373/2026 — Município de Rio do Sul/SC",
+      "resumo": "Fornecimento de solução integrada de software de gestão pública (ERP) em nuvem, licenciamento sem limite de usuários, para o município de Rio do Sul/SC.",
       "prazo": "2026-12-09",
       "valor": "R$ 2.606.690,20",
       "link": "https://pncp.gov.br/app/editais/83102574000106/2026/630",
@@ -1021,29 +936,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Compra de ERP para município de SC; fora do escopo de todos os perfis.",
-      "id": "290b52f2b768",
+      "motivo": "Licitação municipal (SC) para ERP de gestão pública; fora do DF e sem ligação temática com os perfis.",
+      "id": "37b134ff30ad",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
-      "titulo": "Edital nº 006/2026 (Prefeitura de Olinda/PE)",
-      "resumo": "Pregão eletrônico (registro de preços) para fornecimento, implantação, treinamento e suporte de solução ERP de gestão pública para o município de Olinda.",
-      "prazo": "2026-12-10",
-      "valor": "R$ 4.031.817,12",
-      "link": "https://pncp.gov.br/app/editais/10404184000109/2026/657",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Compra de ERP para prefeitura de Olinda/PE; nenhum perfil é fornecedor de ERP nesse estado.",
-      "id": "2bb9f5b0f12e",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Edital nº 12.11.11/2026PE (Itaitinga/CE)",
@@ -1061,6 +959,23 @@
       "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
+    },
+    {
+      "titulo": "Pregão Eletrônico (SRP) nº 006/2026 — Município de Olinda/PE",
+      "resumo": "Registro de preços corporativo para fornecimento, implantação e suporte de solução integrada de gestão pública padrão ERP para o município de Olinda/PE.",
+      "prazo": "2026-12-10",
+      "valor": "R$ 4.031.817,12",
+      "link": "https://pncp.gov.br/app/editais/10404184000109/2026/657",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação municipal (PE) para ERP de gestão pública; fora do DF e sem relação com os perfis.",
+      "id": "c6340db8d402",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI)",
@@ -1122,25 +1037,6 @@
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
-      "titulo": "Edital nº 14/2026 (Prefeitura de Tibau/RN)",
-      "resumo": "Pregão eletrônico municipal (com retificação/republicação) para contratação de ERP em SaaS, incluindo implantação, migração de dados, treinamento e suporte.",
-      "prazo": "2026-12-11",
-      "valor": "R$ 352.492,59",
-      "link": "https://pncp.gov.br/app/editais/01622882000190/2026/105",
-      "documentos": [
-        "https://pncp.gov.br/app/editais/01622882000190/2026/41"
-      ],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação de ERP para o município de Tibau/RN; fora do escopo de todos os perfis.",
-      "id": "427336a029b4",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
-    },
-    {
       "titulo": "Edital nº 40/2026 – Chopinzinho/PR (CPSI Videomonitoramento, lote de postes metálicos)",
       "resumo": "Registro de preços para aquisição, transporte e instalação de postes metálicos e estruturas de sustentação dos equipamentos de videomonitoramento do município de Chopinzinho/PR, decorrente de um Contrato Público para Solução Inovadora (CPSI) já firmado; destinado a fornecedores de infraestrutura metálica.",
       "prazo": "2026-12-11",
@@ -1156,6 +1052,25 @@
       "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
       "categoria": "ppp",
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
+    },
+    {
+      "titulo": "Pregão Eletrônico nº 14/2026 — Município de Tibau/RN",
+      "resumo": "Disponibilização de solução integrada de sistemas de gestão pública municipal (ERP) em SaaS, com implantação, migração de dados, treinamento e suporte, para a prefeitura de Tibau/RN.",
+      "prazo": "2026-12-11",
+      "valor": "R$ 352.492,59",
+      "link": "https://pncp.gov.br/app/editais/01622882000190/2026/41",
+      "documentos": [
+        "https://pncp.gov.br/app/editais/01622882000190/2026/105"
+      ],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação municipal (RN) para ERP administrativo; fora do DF e sem ligação com os perfis.",
+      "id": "7d247c985655",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Edital nº 000017/2026 – Município de Mimoso do Sul/ES",
@@ -1226,6 +1141,23 @@
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
+      "titulo": "Pregão Eletrônico nº 23/2026 — Município de Tucunduva/RS",
+      "resumo": "Contratação de empresa para fornecimento de plataforma integrada de gestão pública tipo ERP em modelo SaaS para a prefeitura de Tucunduva/RS.",
+      "prazo": "2026-12-15",
+      "valor": "R$ 456.746,48",
+      "link": "https://pncp.gov.br/app/editais/87612792000133/2026/98",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação municipal (RS) para ERP administrativo genérico; fora do DF e sem relação com os temas dos perfis.",
+      "id": "21f7ef973593",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
+    },
+    {
       "titulo": "Chamada institucional Fulbright DAI (Distinguished Awards in Teaching Program for International Teachers)",
       "resumo": "Programa de aperfeiçoamento para professores de língua inglesa das redes estaduais; a Comissão Fulbright recebe adesão das SEDUCs até 17/12/2026.",
       "prazo": "2026-12-17",
@@ -1259,24 +1191,31 @@
       "fonte": "pncp-cpsi",
       "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
       "categoria": "ppp",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-11-27T15:16:56-03:00",
+      "verificacao_hash": "bbb5158c",
+      "verificado_em": "2026-11-29T14:00:27-03:00",
+      "docs_verificados": [],
+      "requisitos": "edital completo não acessível; confira os requisitos no link",
+      "avisado": true
     },
     {
-      "titulo": "Edital nº 202632103/2026 (ETICE/CE)",
-      "resumo": "Pregão eletrônico do Estado do Ceará para contratação de licenciamento, instalação, treinamento e suporte de solução ERP; contratante é o governo estadual, fornecedor deve ser empresa de software.",
+      "titulo": "Pregão Eletrônico nº 1051/2026 — Estado do Ceará (unidade compradora 943001, compra 1051/2026)",
+      "resumo": "Contratação de solução integrada de gestão corporativa (ERP) em SaaS, com implantação, customização e suporte, pelo período de 36 meses, para o Governo do Ceará.",
       "prazo": "2026-12-23",
       "valor": null,
-      "link": "https://pncp.gov.br/app/editais/07954480000179/2026/27728",
-      "documentos": [],
+      "link": "https://pncp.gov.br/app/editais/07954480000179/2026/27789",
+      "documentos": [
+        "https://pncp.gov.br/app/editais/07954480000179/2026/27728"
+      ],
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação de compra de ERP para governo do CE; nenhum perfil é fornecedor de ERP nem está no CE.",
-      "id": "869fb65087f5",
+      "motivo": "Licitação estadual (CE) para ERP genérico; fora do DF e sem foco em IA/geotecnologia.",
+      "id": "338ba0091a16",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-11-26T15:30:23-03:00"
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Edital de Chamamento Público nº 191/2026 – CAU/SP (CPSI, Provas de Conceito)",
@@ -1321,6 +1260,23 @@
       "fonte_nome": "CNPq",
       "categoria": "federal",
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
+    },
+    {
+      "titulo": "Pregão Eletrônico PCE nº 95/2026 — Município de Apiúna/SC",
+      "resumo": "Locação de sistema web integrado de gestão pública municipal em nuvem (ERP), com implantação, suporte e treinamento, para a prefeitura, fundo de saúde e câmara de Apiúna/SC.",
+      "prazo": "2027-01-14",
+      "valor": "R$ 491.070,85",
+      "link": "https://pncp.gov.br/app/editais/79373767000116/2026/95",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação municipal (SC) para ERP administrativo; fora do DF e sem relação com os perfis.",
+      "id": "abafbc9c32c7",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Programa Nacional de Incubadoras Tecnológicas de Cooperativas Populares (Proninc) / 2026",
@@ -1546,6 +1502,23 @@
       "docs_verificados": []
     },
     {
+      "titulo": "1ª chamada da Parceria de Matérias-Primas para a Transição Verde e Digital (RAMP)",
+      "resumo": "Chamada transnacional sobre matérias-primas estratégicas para a transição verde e digital, para cooperação internacional em pesquisa.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/112/1-chamada-da-parceria-de-materias-primas-para-a-transicao-verde-e-digital-ramp-",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado) e tema (matérias-primas/mineração) distante dos perfis monitorados.",
+      "id": "3c5a1d1a398e",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
+    },
+    {
       "titulo": "2026 Google Carbon Removal and Superpollutant Elimination R&D Awards",
       "resumo": "Programa de P&D da Google em colaboração com parceiros da indústria e academia para apoiar soluções científicas de remoção de carbono e eliminação de superpoluentes (ex.: meteorização acelerada de rochas, mitigação de superpoluentes).",
       "prazo": null,
@@ -1562,6 +1535,40 @@
       "categoria": "internacional",
       "primeiro_visto": "2026-10-26T16:30:53-03:00",
       "avisado": true
+    },
+    {
+      "titulo": "4ª Chamada Transnacional Conjunta da Parceria de Economia Azul Sustentável",
+      "resumo": "Chamada transnacional conjunta sobre economia azul sustentável (recursos marinhos e costeiros), para cooperação internacional em pesquisa.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/118/4-chamada-transnacional-conjunta-da-parceria-de-economia-azul-sustentavel-",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado), sem informações suficientes para reavaliar elegibilidade.",
+      "id": "281652faafd7",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
+    },
+    {
+      "titulo": "5ª Edição da chamada GCUB – Mob",
+      "resumo": "Chamada de mobilidade acadêmica internacional promovida em parceria com o GCUB (Grupo Coimbra de Universidades Brasileiras).",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/115/5-edicao-da-chamada-gcub-mob",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado), sem informações suficientes para reavaliar elegibilidade.",
+      "id": "3d2b5d3becef",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "African Research Fellowships (ARF) – Call 2026",
@@ -1669,6 +1676,40 @@
       "verificado_em": "2026-11-25T15:42:31-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
+    },
+    {
+      "titulo": "Chamada CONFAP & CDTI 2026-2027",
+      "resumo": "Chamada de cooperação em inovação entre CONFAP e o CDTI (agência espanhola de inovação), sem detalhamento de área temática no texto.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/114/chamada-confap-cdti-2026-2027",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado), sem informações suficientes para reavaliar elegibilidade.",
+      "id": "4a4aecb4dc61",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
+    },
+    {
+      "titulo": "Chamada CONFAP & WBI – Bélgica 2026",
+      "resumo": "Chamada de cooperação em pesquisa entre CONFAP e o WBI (Wallonie-Bruxelles International, Bélgica), sem detalhamento de área temática no texto.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/111/chamada-confap-wbi-belgica-2026",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado), sem informações suficientes para reavaliar elegibilidade.",
+      "id": "23d60c4213a8",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Chamada ERC – CONFAP – 2026 (Research opportunities in Europe for active PhD researchers from Brazil)",
@@ -1812,6 +1853,40 @@
       "avisado": true
     },
     {
+      "titulo": "Chamada Transnacional Conjunta 2026 - Gestão Sustentável dos Recursos Hídricos (Water4All)",
+      "resumo": "Chamada transnacional conjunta sobre gestão sustentável de recursos hídricos (programa Water4All), para cooperação internacional em pesquisa.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/116/chamada-transnacional-conjunta-2026-gestao-sustentavel-dos-recursos-hidricos-water4all-",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado); tema seria compatível com pesquisador, mas já não aceita propostas.",
+      "id": "f366a2469d7c",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
+    },
+    {
+      "titulo": "Chamada Transnacional Conjunta Biodiversa+ (BiodivFuture) 2026-2027",
+      "resumo": "Chamada transnacional conjunta sobre biodiversidade (programa Biodiversa+/BiodivFuture), para cooperação internacional em pesquisa.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/117/chamada-transnacional-conjunta-biodiversa-biodivfuture-2026-2027",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado); tema seria compatível com pesquisador, mas já não aceita propostas.",
+      "id": "3d0e1408a3c8",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
+    },
+    {
       "titulo": "Chamada colaborativa – 2026",
       "resumo": "Chamada do Instituto Serrapilheira para apoio a projetos colaborativos de pesquisa; o texto da página (lista de chamadas) não traz detalhes sobre tema, público-alvo, prazo ou valor.",
       "prazo": null,
@@ -1827,6 +1902,23 @@
       "fonte_nome": "Instituto Serrapilheira",
       "categoria": "inovacao",
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
+    },
+    {
+      "titulo": "Chamada do CONFAP para Apoio Complementar ao MSCA Doctoral Networks 2026",
+      "resumo": "Apoio complementar do CONFAP a pesquisadores/instituições brasileiras participantes de Doctoral Networks do programa europeu Marie Sklodowska-Curie Actions (MSCA).",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/120/chamada-do-confap-para-apoio-complementar-ao-msca-doctoral-networks-2026",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado (status Finalizado), sem informações suficientes para reavaliar elegibilidade.",
+      "id": "e33044aa6da8",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "Chamada pública para laboratório colaborativo de comunicação e ciência",
@@ -2066,6 +2158,23 @@
       "primeiro_visto": "2026-11-20T14:01:51-03:00"
     },
     {
+      "titulo": "DAAD - Programa de Auxílio para Doutorandos com Bolsa Nacional 2026",
+      "resumo": "Programa de auxílio do DAAD para doutorandos brasileiros com bolsa nacional, voltado a intercâmbio/estágio na Alemanha.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/113/daad-programa-de-auxilio-para-doutorandos-com-bolsa-nacional-2026",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "edital encerrado e destinado a doutorandos (ainda cursando doutorado), não a recém-doutor.",
+      "id": "564d5a9e0e0f",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
+    },
+    {
       "titulo": "Doutorado sanduíche nos EUA",
       "resumo": "Até 50 bolsas para brasileiros desenvolverem parte da pesquisa de doutorado (sanduíche) nos EUA.",
       "prazo": null,
@@ -2084,8 +2193,8 @@
       "avisado": true
     },
     {
-      "titulo": "EDITAL DPI/BCE N. 001/2026",
-      "resumo": "A página lista apenas o título e o link do edital, sem resumo, objeto, prazo ou valor descritos no texto fornecido.",
+      "titulo": "EDITAL DPI/BCE Nº 001/2026",
+      "resumo": "Edital conjunto do Decanato de Pesquisa e Inovação com a Biblioteca Central da UnB; sem descrição do objeto no texto disponível.",
       "prazo": null,
       "valor": null,
       "link": "https://dpi.unb.br/editais/editais2026/155-edital-001-2026",
@@ -2093,16 +2202,16 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Texto da página não traz objeto, área ou critérios de elegibilidade para avaliar encaixe em nenhum perfil.",
-      "id": "3cfb353397ed",
+      "motivo": "Sem informações no texto sobre tema, público ou requisitos para confirmar elegibilidade de algum perfil.",
+      "id": "fd9731ba6cc6",
       "fonte": "dpi-unb",
       "fonte_nome": "UnB (DPI/DPG) editais de pesquisa",
       "categoria": "fap",
-      "primeiro_visto": "2026-11-28T13:58:45-03:00"
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
-      "titulo": "EDITAL DPI/DPG - Nº.004/2026 PROGRAMA ISAAC ROITMAN",
-      "resumo": "A página lista apenas o título e o link do edital, sem resumo, objeto, prazo ou valor descritos no texto fornecido.",
+      "titulo": "EDITAL DPI/DPG Nº 004/2026 - PROGRAMA ISAAC ROITMAN",
+      "resumo": "Edital interno da UnB (DPI/DPG); o texto disponível não traz descrição do tema, público-alvo ou financiamento.",
       "prazo": null,
       "valor": null,
       "link": "https://dpi.unb.br/editais/editais2026/167-edital-dpi-dpg-n-004-2026-programa-isaac-roitman",
@@ -2110,12 +2219,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Texto da página não traz objeto, área ou critérios de elegibilidade para avaliar encaixe em nenhum perfil.",
-      "id": "6543eebd3763",
+      "motivo": "Sem informações no texto sobre tema, público ou requisitos para confirmar elegibilidade de algum perfil.",
+      "id": "3654ff7e407b",
       "fonte": "dpi-unb",
       "fonte_nome": "UnB (DPI/DPG) editais de pesquisa",
       "categoria": "fap",
-      "primeiro_visto": "2026-11-28T13:58:45-03:00"
+      "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
       "titulo": "ESA Science Hub Challenges – Call for Participation 2027",
@@ -2156,7 +2265,7 @@
     },
     {
       "titulo": "Edital DPI Nº 002/2026",
-      "resumo": "A página lista apenas o título e o link do edital, sem resumo, objeto, prazo ou valor descritos no texto fornecido.",
+      "resumo": "Edital do Decanato de Pesquisa e Inovação da UnB; sem descrição do objeto no texto disponível.",
       "prazo": null,
       "valor": null,
       "link": "https://dpi.unb.br/editais/editais2026/156-edital-dpi-n-002-2026",
