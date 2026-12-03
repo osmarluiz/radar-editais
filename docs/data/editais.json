@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T02:55:32-03:00",
+  "atualizado_em": "2026-12-03T07:22:16-03:00",
   "editais": [
     {
       "titulo": "EDITAL DPI/DEX/DPG/DEG Nº 003/2026",
@@ -25,31 +25,29 @@
       "docs_verificados": []
     },
     {
-      "titulo": "Chamada CONFAP-FAPDF Marie Sklodowska-Curie Intercâmbio de Pessoal 2026 (MSCA-SE 2026)",
-      "resumo": "Financia intercâmbio internacional de pessoal de pesquisa (staff exchange) no âmbito do programa europeu Marie Sklodowska-Curie, envolvendo instituições do DF em cooperação com parceiros no exterior, sem restrição temática específica.",
+      "titulo": "Chamada CONFAP-FAPDF Marie Sklodowska-Curie Intercâmbio de Pessoal 2026 (Chamada MSCA-SE 2026)",
+      "resumo": "Chamada da FAPDF em parceria com o CONFAP para apoiar o intercâmbio internacional de pessoal de pesquisa (staff exchange) entre instituições do Brasil e da Europa, no âmbito das ações Marie Sklodowska-Curie.",
       "prazo": "2026-05-12",
-      "valor": "Até €5.000 por proposta (recursos totais de €10.000, cofinanciando até 2 projetos)",
+      "valor": "Até €5.000,00 por proposta (convertidos em reais pelo câmbio na data), cofinanciando até 2 projetos de um total de €10.000,00",
       "link": "https://www.fap.df.gov.br/documents/d/fap/chamada-confap-fapdf-msca-se-2026-pdf",
       "documentos": [
-        "https://www.fap.df.gov.br/documents/d/fap/extrato-de-1-retificacao-chamada-confap-fapdf-marie-sklodowska-curie-pdf",
-        "https://www.fap.df.gov.br/documents/d/fap/extrato-da-pdf"
+        "https://www.fap.df.gov.br/documents/d/fap/extrato-de-1-retificacao-chamada-confap-fapdf-marie-sklodowska-curie-pdf"
       ],
       "aberto": false,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Prazo de submissão no SIGFAP (até 12/05/2026) já passou antes de hoje (24/11/2026); chamada encerrada para novas inscrições, sem resultado divulgado no texto.\"",
-      "id": "adfb967c1c96",
+      "motivo": "Prazo de submissão no SIGFAP (12/05/2026) já passou; além disso exige vínculo empregatício/funcional com ICT do DF, e o pesquisador é colaborador sem vínculo empregatício",
+      "id": "406567db1777",
       "fonte": "fapdf-internacional",
       "fonte_nome": "FAPDF (chamadas internacionais)",
       "categoria": "fap",
-      "primeiro_visto": "2026-11-24T16:34:51-03:00",
-      "requisitos": "Brasileiro(a) nato/naturalizado, doutor(a), residente no DF ou RIDE, com vínculo empregatício ou funcional em ICT/instituição promotora de CTI sediada no DF, cadastro no SIGFAP, e proposta vinculada a um projeto já submetido/aprovado na chamada MSCA Staff Exchanges do Horizonte Europa.",
+      "primeiro_visto": "2026-12-03T07:22:16-03:00",
+      "requisitos": "Doutor brasileiro residente no DF/RIDE, com vínculo empregatício ou funcional (não apenas colaborador) com ICT sediada no DF, cuja proposta já tenha sido submetida e aprovada na chamada europeia MSCA Staff Exchanges 2026",
       "verificado": true,
-      "verificado_em": "2026-11-24T16:34:51-03:00",
+      "verificado_em": "2026-12-03T07:22:16-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": [
-        "https://www.fap.df.gov.br/documents/d/fap/extrato-de-1-retificacao-chamada-confap-fapdf-marie-sklodowska-curie-pdf",
-        "https://www.fap.df.gov.br/documents/d/fap/extrato-da-pdf"
+        "https://www.fap.df.gov.br/documents/d/fap/extrato-de-1-retificacao-chamada-confap-fapdf-marie-sklodowska-curie-pdf"
       ]
     },
     {
@@ -142,8 +140,8 @@
       "docs_verificados": []
     },
     {
-      "titulo": "ESA Internal Research Fellowship (PostDoc) – Earth System Science",
-      "resumo": "Bolsa interna de pós-doutorado de dois anos na ESA para quem concluiu ou está próximo de concluir doutorado em física, engenharia ou ciência do sistema terrestre/clima, para pesquisa em Observação da Terra no Earth System Science da ESA.",
+      "titulo": "Internal Research Fellow (PostDoc) in Earth System Science",
+      "resumo": "Fellowship interno de pós-doutorado de dois anos na ESA (Earth System Science) para quem concluiu ou está concluindo um PhD em física, engenharia ou ciência do sistema terrestre/clima, com publicações revisadas por pares, para pesquisa em observação da Terra.",
       "prazo": "2026-07-20",
       "valor": null,
       "link": "https://eo4society.esa.int/2026/06/26/career-opportunities-for-internal-research-fellow-in-earth-system-science-3/",
@@ -151,15 +149,15 @@
       "aberto": false,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "pesquisador tem perfil temático compatível (recém-doutor em observação da Terra/sistema climático), mas o prazo de inscrição (20/07/2026) já passou.",
-      "id": "2efac3e70134",
+      "motivo": "prazo de inscrição (20/07/2026) já passou, edital encerrado",
+      "id": "11c513bbb32b",
       "fonte": "esa-eo4society",
       "fonte_nome": "ESA EO4Society",
       "categoria": "internacional",
-      "primeiro_visto": "2026-11-11T13:19:04-03:00",
-      "requisitos": "Doutor recém-titulado ou próximo de concluir em física, engenharia, ciência do sistema terrestre ou climática, com experiência de pesquisa e publicações revisadas por pares; posição baseada em Frascati, Itália (ESRIN).",
+      "primeiro_visto": "2026-12-03T07:22:16-03:00",
+      "requisitos": "doutor concluído ou quase concluído em física, engenharia, ciência do sistema terrestre ou climática, com experiência em pesquisa e publicações revisadas por pares; posição de dois anos em Frascati, Itália",
       "verificado": true,
-      "verificado_em": "2026-11-11T13:19:04-03:00",
+      "verificado_em": "2026-12-03T07:22:16-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
     },
@@ -490,29 +488,6 @@
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
-      "titulo": "Chamada Transnacional Conjunta - FOREST 2026",
-      "resumo": "Chamada internacional conjunta entre agências de fomento para apoiar projetos de pesquisa cooperativa sobre florestas; destinada a pesquisadores e instituições de pesquisa (ICTs) em parceria internacional.",
-      "prazo": "2026-12-02",
-      "valor": null,
-      "link": "https://confap.org.br/pt/editais/119/chamada-transnacional-conjunta-forest-2026",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "financiamento brasileiro é operacionalizado por FAPs estaduais específicas (PR, AM, RJ, ES, SP, PB); não há FAP-DF participante, então o pesquisador em Brasília (DF) não tem como ser financiado nesta chamada, apesar do tema florestal ser aderente",
-      "id": "fc973679a350",
-      "fonte": "confap",
-      "fonte_nome": "CONFAP (cooperação internacional)",
-      "categoria": "internacional",
-      "primeiro_visto": "2026-10-23T16:33:32-03:00",
-      "avisado": true,
-      "requisitos": "Consórcio transnacional com no mínimo 3 parceiros de 3 países, sendo ao menos 2 Estados-Membros da UE ou associados; participante brasileiro deve pertencer a estado cuja FAP aderiu à chamada (PR, AM, RJ, ES, SP, PB), não há FAP do DF na lista",
-      "verificado": true,
-      "verificado_em": "2026-10-26T17:33:29-03:00",
-      "verificacao_hash": "bbb5158c",
-      "docs_verificados": []
-    },
-    {
       "titulo": "Edital nº 018/2026 - Prefeitura de Cuparaque/MG (suspenso)",
       "resumo": "Pregão para licenciamento de sistemas de gestão pública municipal em nuvem para Cuparaque/MG; licitação está suspensa.",
       "prazo": "2026-12-03",
@@ -531,7 +506,7 @@
     },
     {
       "titulo": "Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação (ARC)",
-      "resumo": "Financia a realização no Brasil de eventos de grande porte (congressos, encontros) em ciência, tecnologia e inovação, em qualquer área do conhecimento.",
+      "resumo": "Apoia a realização no Brasil de eventos de grande porte (congressos, encontros) de abrangência mundial, internacional ou nacional em ciência, tecnologia e inovação.",
       "prazo": "2026-12-04",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
@@ -547,12 +522,12 @@
       "fonte_nome": "CNPq",
       "categoria": "federal",
       "primeiro_visto": "2026-11-19T14:29:47-03:00",
+      "avisado": true,
       "requisitos": "edital completo não encontrado",
       "verificado": true,
       "verificado_em": "2026-11-27T15:16:56-03:00",
       "verificacao_hash": "bbb5158c",
-      "docs_verificados": [],
-      "avisado": true
+      "docs_verificados": []
     },
     {
       "titulo": "Edital nº 166/2026 – Registro de Preços (Município de Tangará/SC)",
@@ -680,8 +655,8 @@
       "docs_verificados": []
     },
     {
-      "titulo": "Chamada Pública CNPq/Petrobras N° 31/2026 - Projeto InspirAÇÃO",
-      "resumo": "Financia ICTs/IES para implementar projeto que amplia a participação de jovens mulheres negras em setores estratégicos da indústria de energia.",
+      "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
+      "resumo": "Financia a implementação do Projeto InspirAÇÃO por ICTs/IES, com recursos da Petrobras, para ampliar a participação de jovens mulheres negras em setores estratégicos da indústria de energia.",
       "prazo": "2026-12-08",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
@@ -689,12 +664,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Restrito a ICT/IES como proponentes institucionais, sem relação com os temas ou tipos de proponente dos perfis.",
-      "id": "f70ab2555a7d",
+      "motivo": "proponente deve ser instituição (ICT/IES), sem relação com os perfis individuais ou empresas monitorados.",
+      "id": "474d94229593",
       "fonte": "cnpq",
       "fonte_nome": "CNPq",
       "categoria": "federal",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
     },
     {
       "titulo": "Edital nº 000056-/2026 – Pregão Eletrônico (Município de Tuneiras do Oeste/PR)",
@@ -919,7 +894,7 @@
     },
     {
       "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI)",
-      "resumo": "Financia pesquisas de mestrado e doutorado desenvolvidas em parceria entre universidades e empresas para projetos de inovação.",
+      "resumo": "Financia bolsas de mestrado e doutorado acadêmico desenvolvidos em parceria entre universidades e empresas, voltados à pesquisa aplicada e à inovação de interesse empresarial.",
       "prazo": "2026-12-11",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
@@ -935,12 +910,12 @@
       "fonte_nome": "CNPq",
       "categoria": "federal",
       "primeiro_visto": "2026-11-27T15:16:56-03:00",
+      "avisado": true,
       "requisitos": "edital completo não encontrado",
       "verificado": true,
       "verificado_em": "2026-11-27T15:16:56-03:00",
       "verificacao_hash": "bbb5158c",
-      "docs_verificados": [],
-      "avisado": true
+      "docs_verificados": []
     },
     {
       "titulo": "Edital nº 008/2026 (SAAE Cordeirópolis/SP)",
@@ -1316,8 +1291,8 @@
       "avisado": true
     },
     {
-      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq (PQ, DT, PQSr)",
-      "resumo": "Concede bolsas de produtividade em pesquisa, desenvolvimento tecnológico/extensão inovadora e pesquisa sênior a pesquisadores com produção científica consolidada.",
+      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
+      "resumo": "Concede bolsas de Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQSr) a pesquisadores com produção científica, tecnológica e de inovação de destaque.",
       "prazo": "2027-01-07",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
@@ -1328,12 +1303,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Exige título de doutor há vários anos, o que exclui o pesquisador recém-doutorado (título obtido em 2026).",
-      "id": "5b420fe3a8fe",
+      "motivo": "exige produção científica consolidada e, em geral, titulação de doutor há vários anos, não contemplando pesquisador recém-doutorado.",
+      "id": "af49604e4a54",
       "fonte": "cnpq",
       "fonte_nome": "CNPq",
       "categoria": "federal",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
     },
     {
       "titulo": "Edital nº PCE 95/2026 – Pregão Eletrônico (Município de Apiúna/SC)",
@@ -1388,27 +1363,63 @@
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
-      "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade (CFBBA)",
-      "resumo": "Apoia a realização de cursos de curta duração em biodiversidade no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica, para intercâmbio científico Brasil-França.",
+      "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
+      "resumo": "Financia bolsas de mestrado e doutorado para projetos de interesse de empresas desenvolvidos em Unidades e Centros de Competência Embrapii, fomentando P&D e inovação aplicada.",
       "prazo": "2027-02-12",
       "valor": null,
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "media",
+      "perfis": [
+        "oz"
+      ],
+      "motivo": "OZ, empresa de tecnologia em IA/geoprocessamento, pode se beneficiar de projeto de mestrado/doutorado em parceria via Embrapii.",
+      "id": "e706dc381991",
+      "fonte": "cnpq",
+      "fonte_nome": "CNPq",
+      "categoria": "federal",
+      "primeiro_visto": "2026-12-03T07:22:16-03:00",
+      "requisitos": "edital completo não encontrado",
+      "verificado": true,
+      "verificado_em": "2026-12-03T07:22:16-03:00",
+      "verificacao_hash": "bbb5158c",
+      "docs_verificados": [],
+      "avisado": true
+    },
+    {
+      "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade (CFBBA)",
+      "resumo": "Apoia a realização de cursos de curta duração em biodiversidade no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica, fortalecendo a cooperação científica Brasil-França.",
+      "prazo": "2027-02-12",
+      "valor": "Até R$ 200.000,00 por proposta (custeio, lado brasileiro), execução de até 18 meses; lado francês (IRD/MEAE) até € 8.000 por curso, limitado a custeio de passagens de participantes franceses",
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
       "documentos": [
         "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/Retificao1Chamada36_2026_CFBBA.pdf"
       ],
       "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Apesar do tema biodiversidade tocar o pesquisador, a chamada financia organização de cursos por instituições, não bolsa/auxílio individual de pesquisa.",
+      "relevancia": "media",
+      "perfis": [
+        "pesquisador"
+      ],
+      "motivo": "tema de biodiversidade interessa ao pesquisador, mas o apoio é para instituição organizar curso de pós-graduação em parceria com instituição francesa, não bolsa ou financiamento de pesquisa individual",
       "id": "0ec140c77f55",
       "fonte": "cnpq",
       "fonte_nome": "CNPq",
       "categoria": "federal",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-11-27T15:16:56-03:00",
+      "requisitos": "Proponente deve apresentar curso de curta duração em biodiversidade (nível mestrado/doutorado) no âmbito do CFBBA, em parceria com instituição de ensino/pesquisa francesa (inclusive Guiana Francesa); apoio financeiro máximo de R$ 200.000,00 (lado brasileiro)",
+      "verificado": true,
+      "verificado_em": "2026-12-03T07:22:16-03:00",
+      "verificacao_hash": "bbb5158c",
+      "docs_verificados": [
+        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/Retificao1Chamada36_2026_CFBBA.pdf"
+      ],
+      "mudanca": "retificação manteve o prazo de inscrição (12/02/2027), mas separou e detalhou o financiamento francês (IRD/MEAE, até €8.000 por curso para passagens), incluiu a Guiana Francesa como parceira elegível, especificou mestrado/doutorado e postergou a divulgação dos resultados (preliminar para abril e final para maio de 2027)",
+      "avisado": true
     },
     {
       "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais",
-      "resumo": "Fomenta produção científica sobre desigualdades étnico-raciais na ciência, educação e sociedade brasileiras.",
+      "resumo": "Fomenta a produção científica sobre os processos de formação e reprodução das desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras.",
       "prazo": "2027-03-01",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
@@ -1416,7 +1427,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Tema de desigualdades étnico-raciais não corresponde a nenhum dos perfis (sensoriamento remoto, IA/geo, fintech ou alimentação).",
+      "motivo": "tema de desigualdades étnico-raciais não se relaciona aos perfis monitorados.",
       "id": "23d760d3aeae",
       "fonte": "cnpq",
       "fonte_nome": "CNPq",
@@ -1424,8 +1435,8 @@
       "primeiro_visto": "2026-11-19T14:29:47-03:00"
     },
     {
-      "titulo": "Chamada CNPq N° 38/2026 - Ciência, Tecnologia e Inovação para Enfrentamento ao Feminicídio e às Violências de Gênero",
-      "resumo": "Apoia projetos de pesquisa em CT&I voltados à prevenção e enfrentamento ao feminicídio e às violências de gênero contra mulheres.",
+      "titulo": "CHAMADA CNPq N° 38/2026 - Ciência, Tecnologia e Inovação para Enfrentamento ao Feminicídio e às Violências de Gênero contra as Mulheres no Brasil",
+      "resumo": "Apoia projetos de pesquisa em ciência, tecnologia e inovação voltados à proteção, prevenção e enfrentamento ao feminicídio e às violências de gênero contra mulheres.",
       "prazo": "2027-03-02",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
@@ -1433,12 +1444,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Pesquisador seria elegível a auxílio de pesquisa, mas o tema (feminicídio/violência de gênero) é totalmente distante de sensoriamento remoto/agro/clima.",
-      "id": "01f4cb72edb8",
+      "motivo": "tema de violência de gênero não tem relação com os perfis monitorados.",
+      "id": "cdf84c26ec13",
       "fonte": "cnpq",
       "fonte_nome": "CNPq",
       "categoria": "federal",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
     },
     {
       "titulo": "Pesquisa Não Clínica e Clínica Estratégica para o SUS",
@@ -1477,7 +1488,7 @@
     },
     {
       "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
-      "resumo": "Seleciona candidatos para desenvolver parte do doutorado ou pós-doutorado na Suécia em áreas definidas entre CNPq, CISB e SAAB AB.",
+      "resumo": "Seleciona candidatos a doutorado ou pós-doutorado para desenvolver parte da pesquisa na Suécia, em áreas definidas em conjunto com a CISB e a SAAB AB (indústria aeroespacial/defesa sueca).",
       "prazo": "2027-03-12",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
@@ -1502,7 +1513,7 @@
     },
     {
       "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
-      "resumo": "Seleciona projetos de pesquisa conjuntos entre grupos brasileiros e franceses (parceria CNPq-ANR), sem restrição de área temática específica.",
+      "resumo": "Seleciona projetos de pesquisa conjuntos entre grupos brasileiros e franceses, visando contribuir para o desenvolvimento científico, tecnológico e a inovação do país.",
       "prazo": "2027-03-31",
       "valor": null,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
@@ -1518,12 +1529,12 @@
       "fonte_nome": "CNPq",
       "categoria": "federal",
       "primeiro_visto": "2026-11-27T15:16:56-03:00",
+      "avisado": true,
       "requisitos": "edital completo não encontrado",
       "verificado": true,
       "verificado_em": "2026-11-27T15:16:56-03:00",
       "verificacao_hash": "bbb5158c",
-      "docs_verificados": [],
-      "avisado": true
+      "docs_verificados": []
     },
     {
       "titulo": "Finep COOPERAMAIS Brasil Tecnologias – Empresas",
@@ -1537,16 +1548,16 @@
       "perfis": [
         "oz"
       ],
-      "motivo": "OZ é empresa elegível (sem restrição de local, todo Brasil) e o tema agroindústria/segurança alimentar combina com seu foco em geoprocessamento/agro, mas exige parceria com cooperativa CAF (≥70% agricultores familiares), que não é natural ao negócio.",
+      "motivo": "OZ é empresa elegível (sem restrição de local, todo Brasil) e tema agroindústria/segurança alimentar combina com seu foco em geoprocessamento/agro, mas exige parceria com cooperativa CAF (≥70% agricultores familiares), que não é natural ao negócio.",
       "id": "19ad2a3e5d4e",
       "fonte": "finep",
       "fonte_nome": "FINEP",
       "categoria": "federal",
       "primeiro_visto": "2026-10-23T16:56:52-03:00",
       "avisado": true,
-      "requisitos": "Empresas (qualquer porte/local no Brasil) que desenvolvam produto ou processo inovador para agroindústria/segurança alimentar, com parceria para desenvolvimento junto a cooperativa cadastrada no CAF com ≥70% de agricultores familiares associados.",
+      "requisitos": "Empresas em subvenção econômica para P&D de produtos/processos para agroindústria e segurança alimentar, com parceria obrigatória com cooperativa cadastrada no CAF com ≥70% de agricultores familiares associados.",
       "verificado": true,
-      "verificado_em": "2026-11-25T15:42:31-03:00",
+      "verificado_em": "2026-12-03T07:22:16-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
     },
@@ -1594,21 +1605,55 @@
       "avisado": true
     },
     {
-      "titulo": "African Research Fellowships (ARF) – Call 2026",
-      "resumo": "Programa de bolsas de pesquisa do EO AFRICA/ESA, em parceria com a Agência Espacial Africana, para capacitar a próxima geração de pesquisadores africanos em Observação da Terra.",
+      "titulo": "Advanced Methods for Resilience Activity (Invitation to Tender)",
+      "resumo": "Invitation to Tender da ESA para desenvolver métodos avançados de processamento de sinal e exploração de dados de observação da Terra aplicados a segurança e resiliência (análise de movimento de alvos, caracterização 3D).",
       "prazo": null,
       "valor": null,
-      "link": "https://eo4society.esa.int/2026/03/18/african-research-fellowships-call-2026/",
+      "link": "https://eo4society.esa.int/2026/10/01/invitation-to-tender-advanced-methods-for-resilience-activity/",
       "documentos": [],
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Restrito a pesquisadores e instituições africanas (parceria ESA/Agência Espacial Africana), não elegível para pesquisador no Brasil.",
-      "id": "b1ff974cab11",
+      "motivo": "Tender da ESA restrito a contratantes de Estados-membros/associados da ESA; empresa brasileira (OZ) e pesquisador brasileiro não são elegíveis, apesar da aderência temática a sensoriamento remoto/IA.",
+      "id": "a1f2cbf93740",
       "fonte": "esa-eo4society",
       "fonte_nome": "ESA EO4Society",
       "categoria": "internacional",
-      "primeiro_visto": "2026-11-11T13:19:04-03:00"
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
+    },
+    {
+      "titulo": "Advancing Sectoral Emissions Monitoring (Invitation to Tender)",
+      "resumo": "Chamada fixa de propostas (Fixed Call for Proposal) da ESA para projetos de P&D que avancem a detecção e quantificação de emissões de gases de efeito estufa (CH4, CO2 e outros) e poluentes atmosféricos por setor específico.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://eo4society.esa.int/2026/12/02/invitation-to-tender-advancing-sectoral-emissions-monitoring/",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Invitation to Tender da ESA normalmente restrita a contratantes de Estados-membros/associados da ESA; Brasil não é elegível, apesar do tema (sensoriamento remoto/emissões) ser próximo do pesquisador e da OZ.",
+      "id": "31931f31eea0",
+      "fonte": "esa-eo4society",
+      "fonte_nome": "ESA EO4Society",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
+    },
+    {
+      "titulo": "African Research Fellowships Call 2026 (ARF)",
+      "resumo": "Programa de fellowships de pesquisa da iniciativa EO AFRICA da ESA, em parceria com a Agência Espacial Africana e a União Africana, voltado a empoderar a próxima geração de pesquisadores africanos em observação da Terra.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://eo4society.esa.int/2026/03/18/african-research-fellowships-call-2026/",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Restrito a pesquisadores africanos no âmbito da parceria ESA/União Africana; não elegível para pesquisador brasileiro, e chamada publicada em março de 2026 provavelmente já encerrada.",
+      "id": "914e1763a3cb",
+      "fonte": "esa-eo4society",
+      "fonte_nome": "ESA EO4Society",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
     },
     {
       "titulo": "CAPES/CNJ - Apoio a Pesquisas Judiciárias Constitucionais",
@@ -1630,7 +1675,7 @@
     },
     {
       "titulo": "CPSI Nº 001/2026 – Desafio BNDES Inteligência de Dados em Saúde",
-      "resumo": "Contratação pública de teste de solução inovadora de inteligência de dados para organização, análise e avaliação em saúde suplementar e ocupacional, com proposta de planos de ação para redução de custos e aumento da qualidade de saúde dos funcionários do BNDES.",
+      "resumo": "Contratação pública de teste de solução inovadora de inteligência de dados para organização, análise e avaliação em saúde suplementar e ocupacional, com foco em redução de custos e aumento da qualidade de saúde dos funcionários do BNDES.",
       "prazo": null,
       "valor": null,
       "link": "https://www.worldlabs.org/opportunity/inteligencia-dados-saude",
@@ -1646,15 +1691,15 @@
       "fonte_nome": "BNDES",
       "categoria": "inovacao",
       "primeiro_visto": "2026-12-02T02:55:32-03:00",
-      "verificacao_hash": "bbb5158c",
-      "verificado_em": "2026-12-02T02:55:32-03:00",
-      "docs_verificados": [],
+      "avisado": true,
       "requisitos": "edital completo não acessível; confira os requisitos no link",
-      "avisado": true
+      "verificado_em": "2026-12-02T02:55:32-03:00",
+      "verificacao_hash": "bbb5158c",
+      "docs_verificados": []
     },
     {
       "titulo": "CPSI Nº 002/2025 – Desafio BNDES Score Inteligente de MEI e Microempresas",
-      "resumo": "Contratação pública de teste de solução inovadora para qualificação e segmentação de solicitações de crédito (leads) de MEI e microempresas no Canal MPME do BNDES.",
+      "resumo": "Contratação de teste de solução inovadora para qualificação e segmentação de solicitações de crédito (leads) do Canal MPME de MEI e microempresas do BNDES, com investimento total de até R$300 mil.",
       "prazo": null,
       "valor": "R$300 mil",
       "link": "https://www.worldlabs.org/opportunity/desafio-bndes-score-inteligente-de-mei-e-micro",
@@ -1672,13 +1717,13 @@
       "primeiro_visto": "2026-10-26T16:30:53-03:00",
       "avisado": true,
       "requisitos": "edital completo não acessível; confira os requisitos no link",
-      "verificado_em": "2026-11-25T15:42:31-03:00",
+      "verificado_em": "2026-12-03T07:22:16-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
     },
     {
       "titulo": "CPSI Nº 003/2025 – Desafio BNDES IA Jurídica",
-      "resumo": "Contratação pública de desenvolvimento de solução baseada em Inteligência Artificial para apoiar a elaboração de manifestações jurídicas e petições em todo o Sistema BNDES, via CPSI (Lei Complementar nº 182/2021).",
+      "resumo": "Contratação de desenvolvimento de solução de Inteligência Artificial para apoiar a elaboração de manifestações jurídicas e petições em todos os ramos do Direito, para uso do Sistema BNDES, via CPSI (Lei Complementar nº 182/2021).",
       "prazo": null,
       "valor": null,
       "link": "https://www.worldlabs.org/opportunity/desafio-bndes-ia-juridica",
@@ -1696,31 +1741,34 @@
       "primeiro_visto": "2026-10-26T16:30:53-03:00",
       "avisado": true,
       "requisitos": "edital completo não acessível; confira os requisitos no link",
-      "verificado_em": "2026-11-25T15:42:31-03:00",
+      "verificado_em": "2026-12-03T07:22:16-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
     },
     {
-      "titulo": "Chamada ERC – CONFAP – 2026 (Research opportunities in Europe for active PhD researchers from Brazil)",
-      "resumo": "Financia estadia de pesquisa na Europa para doutorandos brasileiros com tese em andamento (active PhD researchers); não é destinada a pesquisadores que já concluíram o doutorado.",
+      "titulo": "CarbonSAT: Announcement of Opportunity (Tropical Carbon Observatory)",
+      "resumo": "Chamada da Schmidt Sciences para propostas de pesquisa ligadas à missão CarbonSAT, um observatório para monitoramento de carbono tropical via satélite, voltada a pesquisadores e equipes científicas na área de clima e sensoriamento remoto.",
       "prazo": null,
       "valor": null,
-      "link": "https://www.fap.df.gov.br/documents/d/fap/sei_gdf-206678124-chamada-publica-diretrizes-fapdf-pdf",
-      "documentos": [
-        "https://www.fap.df.gov.br/documents/d/fap/visualizar_pdf-41-pdf-1",
-        "https://www.fap.df.gov.br/documents/d/fap/visualizar_pdf-41-pdf",
-        "https://www.fap.df.gov.br/documents/d/fap/visualizar_pdf-25-1-pdf",
-        "https://www.fap.df.gov.br/documents/d/fap/extrato-da-chamada-erc-confap-2026-pdf"
+      "link": "https://docs.google.com/document/d/1qQ-8QjmsdYctnpTrR65uDzQpGZ4_fH_bcuM6kvx9qY0/edit?tab=t.0",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "alta",
+      "perfis": [
+        "pesquisador"
       ],
-      "aberto": false,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Restrita a doutorandos com tese em andamento (não recém-doutores) e chamada já encerrada, com resultado final publicado em 12/11/2026.",
-      "id": "729b40b1c0cd",
-      "fonte": "fapdf-internacional",
-      "fonte_nome": "FAPDF (chamadas internacionais)",
-      "categoria": "fap",
-      "primeiro_visto": "2026-11-24T16:34:51-03:00"
+      "motivo": "Alta para o pesquisador por ser chamada internacional de pesquisa em sensoriamento remoto/clima (carbono tropical via satélite), tema central de sua formação; baixa para OZ/CashPago/Ricco pois é chamada científica para equipes de pesquisa, não para empresas.",
+      "id": "da191a2d8a41",
+      "fonte": "schmidt-sciences",
+      "fonte_nome": "Schmidt Sciences",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-03T07:22:16-03:00",
+      "requisitos": "edital completo não encontrado",
+      "verificado": true,
+      "verificado_em": "2026-12-03T07:22:16-03:00",
+      "verificacao_hash": "bbb5158c",
+      "docs_verificados": [],
+      "avisado": true
     },
     {
       "titulo": "Chamada Interna nº 02/2026 para Projetos de Alto Impacto em Economia Circular – Petrobras",
@@ -1758,14 +1806,11 @@
     },
     {
       "titulo": "Chamada MCI – Mobility CONFAP Italy 2026",
-      "resumo": "Financia mobilidade internacional de pesquisadores entre o DF e a Itália, no âmbito da cooperação CONFAP-Itália.",
+      "resumo": "Chamada de mobilidade internacional do CONFAP/FAPDF para pesquisadores brasileiros desenvolverem atividades de pesquisa na Itália; o resultado preliminar já foi publicado, indicando que o período de submissão está encerrado.",
       "prazo": null,
       "valor": "Bolsa de pós-doutorado: R$ 10.000,00/mês por até 3 meses + bilhete aéreo ida e volta limitado a R$ 9.000,00 (mestrado R$ 6.000,00/mês e doutorado R$ 8.000,00/mês, mesmas condições)",
       "link": "https://www.fap.df.gov.br/documents/d/fap/sei_216532652_chamada_publica_69-pdf",
-      "documentos": [
-        "https://www.fap.df.gov.br/documents/d/fap/resultado_preliminar_confap-1-pdf",
-        "https://www.fap.df.gov.br/documents/d/fap/visualizar_pdf-37-pdf"
-      ],
+      "documentos": [],
       "aberto": true,
       "relevancia": "media",
       "perfis": [
@@ -2148,8 +2193,8 @@
       "primeiro_visto": "2026-11-29T14:00:27-03:00"
     },
     {
-      "titulo": "ESA Science Hub Challenges – Call for Participation 2027",
-      "resumo": "Convite a universidades com programas de mestrado ou doutorado em Observação da Terra, Ciências Ambientais, Sensoriamento Remoto e áreas afins para que seus estudantes participem dos desafios do ESA Science Hub, usando dados e questões científicas reais da ESA.",
+      "titulo": "ESA Science Hub Challenges – 2027 Call for Participation",
+      "resumo": "Chamada para universidades com programas de mestrado/doutorado em observação da Terra, ciência ambiental e sensoriamento remoto participarem com equipes de estudantes em desafios científicos reais usando dados da ESA.",
       "prazo": null,
       "valor": null,
       "link": "https://eo4society.esa.int/2026/11/05/the-2027-edition-of-science-hub-challenges-has-been-launched/",
@@ -2157,12 +2202,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Direcionado a estudantes de universidades (não a pesquisador individual pleno) e sem valor de financiamento informado; ligação com o pesquisador é apenas hipotética.",
-      "id": "fbe75c42fe6f",
+      "motivo": "Dirigido a equipes de estudantes de universidades, não a pesquisador individual colaborador nem a empresas, e não é financiamento direto.",
+      "id": "78c9c6dd3683",
       "fonte": "esa-eo4society",
       "fonte_nome": "ESA EO4Society",
       "categoria": "internacional",
-      "primeiro_visto": "2026-11-11T13:19:04-03:00"
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
     },
     {
       "titulo": "Edital 07/2026 - Reciclotech",
@@ -2227,7 +2272,7 @@
     },
     {
       "titulo": "Edital Made in Quadrado",
-      "resumo": "Edital com inscrições permanentes para produtores do Distrito Federal, lançado durante a programação do evento Alimenta 2026; o texto não detalha o que exatamente é financiado ou oferecido.",
+      "resumo": "Chamada do Sebrae no DF com inscrições permanentes para seleção de produtores do Distrito Federal, lançada durante o Alimenta 2026.",
       "prazo": null,
       "valor": null,
       "link": "https://df.agenciasebrae.com.br/cultura-empreendedora/edital-made-in-quadrado-abre-inscricoes-permanentes-para-produtores-do-distrito-federal/",
@@ -2235,7 +2280,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "destinado a produtores em geral do DF, sem detalhes sobre financiamento de tecnologia; não há correspondência clara com os temas específicos de pesquisa, IA/geotecnologia, fintech/turismo ou automação de estoque dos perfis monitorados.",
+      "motivo": "Edital voltado a produtores artesanais/locais do DF para um espaço físico de comercialização, sem relação com pesquisa, TI, fintech ou hamburgueria.",
       "id": "15f2d0fd81da",
       "fonte": "sebrae-df",
       "fonte_nome": "Sebrae DF",
@@ -2390,23 +2435,6 @@
       "categoria": "internacional",
       "primeiro_visto": "2026-10-23T16:33:32-03:00",
       "avisado": true
-    },
-    {
-      "titulo": "Invitation to Tender – Advanced Methods for Resilience Activity",
-      "resumo": "Chamada (ITT) da ESA para desenvolvimento de métodos avançados de processamento de sinal e exploração de dados de Observação da Terra voltados a aplicações de resiliência e segurança (análise de movimento de alvos, caracterização 3D).",
-      "prazo": null,
-      "valor": null,
-      "link": "https://eo4society.esa.int/2026/10/01/invitation-to-tender-advanced-methods-for-resilience-activity/",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Invitation to Tender da ESA costuma ser restrita a empresas de Estados-membros/cooperantes da ESA; OZ, empresa brasileira, não é claramente elegível.",
-      "id": "1b26c1f78400",
-      "fonte": "esa-eo4society",
-      "fonte_nome": "ESA EO4Society",
-      "categoria": "internacional",
-      "primeiro_visto": "2026-11-11T13:19:04-03:00"
     },
     {
       "titulo": "LIFT Lab – Pré-inscrição Edição 2027",
@@ -3004,6 +3032,23 @@
       "verificado_em": "2026-11-27T15:16:56-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
+    },
+    {
+      "titulo": "Prêmio Café do Cerrado Central (2ª edição)",
+      "resumo": "Premiação do Sebrae no DF em parceria com Sistema Fape-DF/Senar/Sindicatos para incentivar a melhoria da produção de café e fortalecer a identidade do café da região do Cerrado Central.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://df.agenciasebrae.com.br/cultura-empreendedora/evento-marca-o-lancamento-da-segunda-edicao-do-premio-cafe-do-cerrado-central/",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Premiação restrita a produtores de café do Cerrado; sem ligação direta com pesquisa em sensoriamento remoto, TI, fintech de turismo ou hamburgueria.",
+      "id": "3f67d18fb439",
+      "fonte": "sebrae-df",
+      "fonte_nome": "Sebrae DF",
+      "categoria": "empresas",
+      "primeiro_visto": "2026-12-03T07:22:16-03:00"
     },
     {
       "titulo": "Pé-de-meia Licenciaturas",
