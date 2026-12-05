@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T14:06:59-03:00",
+  "atualizado_em": "2026-12-05T14:18:53-03:00",
   "editais": [
     {
       "titulo": "EDITAL DPI/DEX/DPG/DEG Nº 003/2026",
@@ -388,57 +388,6 @@
       "docs_verificados": []
     },
     {
-      "titulo": "Aviso de Contratação Direta nº 49/2026 (Belém/PB)",
-      "resumo": "Dispensa de licitação para cessão de software de sistema integrado de gestão da educação para a Secretaria de Educação de Belém/PB.",
-      "prazo": "2026-12-01",
-      "valor": "R$ 37.266,60",
-      "link": "https://pncp.gov.br/app/editais/08928517000157/2026/132",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Contratação direta restrita a município da PB, sem relação com os perfis.",
-      "id": "d3059b69183f",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
-      "titulo": "Edital nº 37/2026 (Uniflor/PR)",
-      "resumo": "Licença de uso de sistema integrado de gestão municipal para Poder Executivo, Legislativo e Fundo de Previdência de Uniflor/PR.",
-      "prazo": "2026-12-01",
-      "valor": null,
-      "link": "https://pncp.gov.br/app/editais/76279975000162/2026/106",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal restrita ao PR, sem relação com os perfis.",
-      "id": "dd02f306ca60",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
-      "titulo": "Edital nº 52/2026 (Rio Largo/AL)",
-      "resumo": "Contratação de cessão/licenciamento de softwares para implantação de sistemas integrados de gestão pública para o município de Rio Largo/AL.",
-      "prazo": "2026-12-01",
-      "valor": "R$ 551.000,00",
-      "link": "https://pncp.gov.br/app/editais/12200168000120/2026/222",
-      "documentos": [],
-      "aberto": false,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Processo suspenso e restrito a município de AL, sem relação com os perfis.",
-      "id": "63c787b5b408",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
       "titulo": "Subvenção Descentralizada Seleção de Parceiros em Fluxo Contínuo - Pró Amazônia Empreende",
       "resumo": "Seleção de agências de fomento que repassarão recursos de subvenção econômica a empresas com sede/filial em municípios da Amazônia Legal e faturamento anual até R$ 16 milhões.",
       "prazo": "2026-12-01",
@@ -524,40 +473,6 @@
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
     },
     {
-      "titulo": "Edital nº 6/2026 (CISCOMCAM - Campo Mourão/PR)",
-      "resumo": "Locação de sistema integrado de gestão pública tipo ERP para o Consórcio Intermunicipal de Saúde da Região de Campo Mourão/PR.",
-      "prazo": "2026-12-07",
-      "valor": "R$ 176.710,44",
-      "link": "https://pncp.gov.br/app/editais/95640322000101/2026/96",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação de consórcio de saúde no PR, sem relação com os perfis do DF.",
-      "id": "65d27b31593e",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
-      "titulo": "Edital nº PE 080/2026 (Santa Rita do Sapucaí/MG)",
-      "resumo": "Locação de sistemas integrados de gestão pública municipal para Prefeitura e Câmara de Santa Rita do Sapucaí/MG.",
-      "prazo": "2026-12-07",
-      "valor": null,
-      "link": "https://pncp.gov.br/app/editais/18192898000102/2026/239",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal em MG com orçamento sigiloso, sem relação com os perfis.",
-      "id": "ae2eca0da5d5",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
       "titulo": "Aviso de Contratação Direta nº 337/2026 – Ministério da Saúde (Brasília/DF)",
       "resumo": "Dispensa para estação de serviços de gerenciamento e controle de aquisição de combustíveis e gestão de frota do Ministério da Saúde.",
       "prazo": "2026-12-08",
@@ -573,6 +488,40 @@
       "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
       "categoria": "licitacao",
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
+    },
+    {
+      "titulo": "Aviso de Contratação Direta nº 44761/2026 – Dispensa 054/2026 (Valparaíso de Goiás/GO)",
+      "resumo": "Contratação do software SIGA3 para atendimento ao cidadão (Atendeval) da Secretaria de Finanças e Planejamento de Valparaíso de Goiás.",
+      "prazo": "2026-12-08",
+      "valor": "R$ 32.083,10",
+      "link": "https://pncp.gov.br/app/editais/01616319000109/2026/216",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Dispensa de licitação para software de atendimento ao cidadão, restrita a Valparaíso de Goiás/GO; fora do escopo dos perfis.",
+      "id": "688b17e8fd50",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
+    },
+    {
+      "titulo": "Aviso de Contratação Direta nº DE4-2026-1/2026 (Madre de Deus/BA)",
+      "resumo": "Assessoria técnica para alimentação e acompanhamento do SIGA (Sistema Integrado de Gestão e Auditoria) do TCM-BA pelo município de Madre de Deus.",
+      "prazo": "2026-12-08",
+      "valor": "R$ 52.800,00",
+      "link": "https://pncp.gov.br/app/editais/33919960000109/2026/53",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Serviço de consultoria contábil/auditoria municipal restrito a Madre de Deus/BA; sem relação com os perfis monitorados.",
+      "id": "d4a2d78157be",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "COOPERAMAIS Tecnologia - ICT",
@@ -632,21 +581,21 @@
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
     },
     {
-      "titulo": "Edital nº PCP 3/2026 (Seara/SC)",
-      "resumo": "Licença SaaS de sistema integrado de gestão legislativa e administrativa para a Câmara Municipal de Seara/SC.",
-      "prazo": "2026-12-08",
-      "valor": "R$ 45.428,80",
-      "link": "https://pncp.gov.br/app/editais/73972226000128/2026/21",
+      "titulo": "Aviso de Contratação Direta nº 015/2026 (Santa Rosa da Serra/MG)",
+      "resumo": "Implantação de sistema integrado de gestão e controle escolar para integrar escolas municipais à Secretaria de Educação de Santa Rosa da Serra.",
+      "prazo": "2026-12-09",
+      "valor": "R$ 20.220,00",
+      "link": "https://pncp.gov.br/app/editais/18192252000125/2026/60",
       "documentos": [],
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação legislativa municipal em SC, sem relação com os perfis.",
-      "id": "0f4d18930d5b",
+      "motivo": "Software escolar de baixo valor, restrito a Santa Rosa da Serra/MG; sem relação com os perfis.",
+      "id": "fadcdecad18e",
       "fonte": "pncp-sistemas-gestao",
       "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Aviso de Contratação Direta nº 16/2026 – Câmara Municipal de Padre Paraíso/MG",
@@ -683,23 +632,6 @@
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
     },
     {
-      "titulo": "Edital nº 13/2026 (Araponga/MG)",
-      "resumo": "Fornecimento de licença SaaS de sistema integrado para gestão pública municipal, para Prefeitura, Câmara e Fundo de Previdência de Araponga/MG.",
-      "prazo": "2026-12-09",
-      "valor": "R$ 583.262,38",
-      "link": "https://pncp.gov.br/app/editais/18132167000171/2026/24",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal restrita a MG, sem relação com os temas dos perfis.",
-      "id": "dc657f9418d3",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
       "titulo": "Edital nº 38/2026 – Município de Jordânia/MG",
       "resumo": "Registro de preços para administração e gerenciamento de despesas com combustíveis das frotas municipais via cartão eletrônico com chip.",
       "prazo": "2026-12-09",
@@ -717,23 +649,6 @@
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
     },
     {
-      "titulo": "Edital nº 48/2026 (Paula Freitas/PR)",
-      "resumo": "Solução informatizada em nuvem para gestão pública municipal da Prefeitura de Paula Freitas/PR.",
-      "prazo": "2026-12-09",
-      "valor": "R$ 906.285,50",
-      "link": "https://pncp.gov.br/app/editais/75687954000113/2026/62",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal restrita ao PR, sem relação com os perfis.",
-      "id": "c00887284f69",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
       "titulo": "Edital nº 006/2026 – Registro de Preços Corporativo (Município de Olinda/PE)",
       "resumo": "Registro de preços corporativo para fornecimento, implantação, treinamento e suporte de solução ERP de gestão pública para o Município de Olinda/PE.",
       "prazo": "2026-12-10",
@@ -749,23 +664,6 @@
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
-    },
-    {
-      "titulo": "Edital nº 12.11.11/2026PE (Itaitinga/CE)",
-      "resumo": "Consultoria educacional e pedagógica com soluções tecnológicas integradas para a Secretaria de Educação de Itaitinga/CE.",
-      "prazo": "2026-12-10",
-      "valor": "R$ 1.303.344,84",
-      "link": "https://pncp.gov.br/app/editais/41563628000182/2026/81",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal de educação no CE, sem relação com os perfis do DF.",
-      "id": "95349f0d222d",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
       "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação – MAI/DAI",
@@ -793,40 +691,6 @@
       "avisado": true
     },
     {
-      "titulo": "Edital nº 008/2026 (SAAE Cordeirópolis/SP)",
-      "resumo": "Contratação de licenciamento SaaS de sistema integrado de gestão comercial/operacional/administrativa de saneamento básico para o SAAE de Cordeirópolis/SP.",
-      "prazo": "2026-12-11",
-      "valor": "R$ 816.064,00",
-      "link": "https://pncp.gov.br/app/editais/45754108000108/2026/370",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação restrita a órgão de SP, fora do escopo de qualquer perfil do DF.",
-      "id": "c5f2bd57f219",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
-      "titulo": "Edital nº 029/2026 (Açailândia/MA)",
-      "resumo": "Fornecimento de sistema informatizado integrado de gestão hospitalar para o Fundo Municipal de Saúde de Açailândia/MA.",
-      "prazo": "2026-12-11",
-      "valor": "R$ 163.732,80",
-      "link": "https://pncp.gov.br/app/editais/11816419000132/2026/8",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal de saúde no MA, sem relação com os perfis do DF.",
-      "id": "55f0cc2e88c6",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
       "titulo": "Edital nº 14/2026 – Pregão Eletrônico (Município de Tibau/RN)",
       "resumo": "Disponibilização de solução ERP SaaS de gestão pública municipal (licenciamento, implantação, migração, treinamento e suporte) para a Prefeitura de Tibau/RN.",
       "prazo": "2026-12-11",
@@ -846,8 +710,8 @@
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
     },
     {
-      "titulo": "Edital nº 40/2026 – Chopinzinho/PR (CPSI Videomonitoramento, lote de postes metálicos)",
-      "resumo": "Registro de preços para aquisição, transporte e instalação de postes metálicos e estruturas de sustentação dos equipamentos de videomonitoramento do município de Chopinzinho/PR, decorrente de um Contrato Público para Solução Inovadora (CPSI) já firmado; destinado a fornecedores de infraestrutura metálica.",
+      "titulo": "Edital nº 40/2026 (Pregão Eletrônico, SRP) – Município de Chopinzinho/PR",
+      "resumo": "Registro de preços para aquisição e instalação de postes metálicos de sustentação do sistema de videomonitoramento já contratado via CPSI do município de Chopinzinho/PR.",
       "prazo": "2026-12-11",
       "valor": "R$ 298.013,76",
       "link": "https://pncp.gov.br/app/editais/76995414000160/2026/243",
@@ -855,46 +719,29 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Restrito à instalação física de postes metálicos em Chopinzinho/PR, sem relação com IA, geoprocessamento, pesquisa, turismo ou alimentação.",
-      "id": "5342760f4c7c",
+      "motivo": "Fornecimento de equipamento físico (postes), decorrente de CPSI já executado, restrito a Chopinzinho/PR; sem ligação com os perfis do DF.",
+      "id": "af547c89ad75",
       "fonte": "pncp-cpsi",
       "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
       "categoria": "ppp",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
-      "titulo": "Edital nº 23/2026 (Carmo da Cachoeira/MG)",
-      "resumo": "Licitação municipal para licença de uso de sistema integrado de gestão educacional, destinada à Prefeitura de Carmo da Cachoeira/MG.",
+      "titulo": "Edital nº 021/2026 – Pregão Eletrônico (América Dourada/BA)",
+      "resumo": "Locação de sistema customizável para gestão eficiente das contratações públicas da Prefeitura de América Dourada.",
       "prazo": "2026-12-14",
-      "valor": "R$ 43.211,52",
-      "link": "https://pncp.gov.br/app/editais/18240135000190/2026/33",
+      "valor": null,
+      "link": "https://pncp.gov.br/app/editais/13891536000196/2026/31",
       "documentos": [],
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação pública municipal restrita a MG, sem relação com os temas dos perfis (DF).",
-      "id": "155e1153f086",
+      "motivo": "Software de gestão de compras públicas com orçamento sigiloso, restrito a América Dourada/BA; fora do escopo dos perfis.",
+      "id": "d0d8e22c4324",
       "fonte": "pncp-sistemas-gestao",
       "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
-    },
-    {
-      "titulo": "Edital nº 37/2026 (Corumbá/MS)",
-      "resumo": "Locação de sistema integrado de gestão pública e de sistemas de saúde/educação/assistência social para a Prefeitura de Corumbá/MS.",
-      "prazo": "2026-12-14",
-      "valor": "R$ 3.702.270,00",
-      "link": "https://pncp.gov.br/app/editais/03330461000110/2026/165",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal restrita a MS, fora do escopo dos perfis do DF.",
-      "id": "192d1a70d3e6",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Edital nº 53356/2026 – Fundo Municipal de Saúde de Goianésia/GO",
@@ -912,23 +759,6 @@
       "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
       "categoria": "licitacao",
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
-    },
-    {
-      "titulo": "Edital nº 56/2026 (Brasilândia/MS)",
-      "resumo": "Fornecimento e implantação de sistema integrado de gestão da Assistência Social para o Fundo Municipal de Assistência Social de Brasilândia/MS.",
-      "prazo": "2026-12-14",
-      "valor": null,
-      "link": "https://pncp.gov.br/app/editais/15283041000100/2026/6",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação municipal em MS com orçamento sigiloso, sem relação com os perfis.",
-      "id": "30f394153cbc",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
       "titulo": "Edital nº 051/2026 – Município de Venda Nova do Imigrante/ES",
@@ -965,6 +795,23 @@
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
     },
     {
+      "titulo": "Edital nº 203/2026 – Pregão Eletrônico nº 090/2026 (Suzano/SP)",
+      "resumo": "Implantação e customização de sistema integrado de gestão pública municipal para a Prefeitura de Suzano.",
+      "prazo": "2026-12-16",
+      "valor": "R$ 18.192.103,66",
+      "link": "https://pncp.gov.br/app/editais/46523056000121/2026/164",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "ERP municipal de grande porte, restrito a Suzano/SP; sem ligação com os temas dos perfis monitorados.",
+      "id": "6b381b883cca",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
+    },
+    {
       "titulo": "Chamada institucional Fulbright DAI (Distinguished Awards in Teaching Program for International Teachers)",
       "resumo": "Programa de aperfeiçoamento para professores de língua inglesa das redes estaduais; a Comissão Fulbright recebe adesão das SEDUCs até 17/12/2026.",
       "prazo": "2026-12-17",
@@ -980,6 +827,23 @@
       "fonte_nome": "Fulbright Brasil",
       "categoria": "internacional",
       "primeiro_visto": "2026-11-20T14:01:51-03:00"
+    },
+    {
+      "titulo": "Edital nº 00002/2026 – Pregão Eletrônico (SAAE Jaguaré/ES)",
+      "resumo": "Locação de sistema integrado de gestão comercial e operacional de saneamento, em nuvem, incluindo fornecimento de equipamentos para o SAAE de Jaguaré.",
+      "prazo": "2026-12-17",
+      "valor": null,
+      "link": "https://pncp.gov.br/app/editais/27559665000196/2026/5",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Software de gestão de saneamento com orçamento sigiloso, restrito a Jaguaré/ES; fora do foco dos perfis.",
+      "id": "543f8c976ba6",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Edital nº 014/2026 – Município de Monjolos/MG",
@@ -1016,6 +880,23 @@
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
     },
     {
+      "titulo": "Edital nº 1/2026 – Pregão Eletrônico (Câmara Municipal de Itamarati de Minas/MG)",
+      "resumo": "Licença de uso e locação de software de gestão pública municipal para a Câmara de Itamarati de Minas.",
+      "prazo": "2026-12-17",
+      "valor": "R$ 21.405,74",
+      "link": "https://pncp.gov.br/app/editais/02349350000193/2026/1",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Software legislativo genérico, de baixo valor, restrito a Itamarati de Minas/MG; sem ligação com os perfis.",
+      "id": "8209756ff13b",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
+    },
+    {
       "titulo": "Edital nº 43/2026 – Pregão Eletrônico (Município de Flórida/PR)",
       "resumo": "Contratação de empresa especializada para fornecimento, implantação, migração de dados, treinamento e suporte de solução ERP de gestão pública municipal para a Prefeitura de Flórida/PR.",
       "prazo": "2026-12-17",
@@ -1031,6 +912,23 @@
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
+    },
+    {
+      "titulo": "Edital nº 5 | Processo 77/2026 – Pregão Eletrônico (Câmara de Cachoeira do Sul/RS)",
+      "resumo": "Fornecimento, implantação e suporte de sistema integrado de gestão legislativa (SaaS) para a Câmara de Vereadores de Cachoeira do Sul.",
+      "prazo": "2026-12-17",
+      "valor": "R$ 539.838,50",
+      "link": "https://pncp.gov.br/app/editais/89201180000183/2026/93",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Software legislativo municipal, restrito a Cachoeira do Sul/RS; sem relação com os perfis monitorados.",
+      "id": "484dbaaafcd4",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Edital nº 019/2026-PMB – Município de Bodocó/PE",
@@ -1050,8 +948,25 @@
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
     },
     {
-      "titulo": "Edital nº 41/2026 – Município de Sidrolândia/MS",
-      "resumo": "Pregão eletrônico para sistemas integrados de gestão pública (Prefeitura, Câmara e Instituto de Previdência) e locação de equipamento de controle de ponto.",
+      "titulo": "Edital nº 13/2026 – Pregão Eletrônico (SAAE Itapira/SP)",
+      "resumo": "Contratação de locação de sistema integrado de gestão comercial e operacional dos serviços de saneamento do município.",
+      "prazo": "2026-12-18",
+      "valor": "R$ 3.072.094,00",
+      "link": "https://pncp.gov.br/app/editais/46378766000105/2026/44",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Software de gestão comercial de saneamento municipal, sem relação com os temas dos perfis monitorados; restrito a Itapira/SP.",
+      "id": "cc298ef0d8e2",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
+    },
+    {
+      "titulo": "Edital nº 41/2026 – Pregão Eletrônico (Sidrolândia/MS)",
+      "resumo": "Licença de sistemas integrados de gestão pública (SIAFIC) para Prefeitura, Câmara e Instituto de Previdência de Sidrolândia, além de locação de controle de ponto.",
       "prazo": "2026-12-18",
       "valor": "R$ 1.689.964,51",
       "link": "https://pncp.gov.br/app/editais/03501574000131/2026/126",
@@ -1059,12 +974,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Contratação municipal em Mato Grosso do Sul, sem relação com os temas ou localização dos perfis.",
-      "id": "f1f7f3b02e3a",
-      "fonte": "pncp-gestao-frota",
-      "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
+      "motivo": "Software administrativo/financeiro municipal, restrito a Sidrolândia/MS; sem relação com os temas dos perfis.",
+      "id": "4aa6ed4b4f06",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-04T14:06:59-03:00"
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Edital nº 00342026/2026 – CISVER (Consórcio Intermunicipal de Saúde das Vertentes, MG)",
@@ -1084,8 +999,8 @@
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
     },
     {
-      "titulo": "Edital nº 062/2026 – Município de Rio Bananal/ES",
-      "resumo": "Pregão eletrônico para fornecimento de sistema de gestão pública em SaaS, com implantação, migração de dados, treinamento e suporte técnico.",
+      "titulo": "Edital nº 062/2026 – Pregão Eletrônico (Rio Bananal/ES)",
+      "resumo": "Contratação de sistema informatizado de gestão pública (cessão de uso, implantação, treinamento e suporte) para o município de Rio Bananal.",
       "prazo": "2026-12-21",
       "valor": "R$ 1.421.186,43",
       "link": "https://pncp.gov.br/app/editais/27744143000164/2026/129",
@@ -1093,12 +1008,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Contratação de ERP municipal no Espírito Santo, fora do escopo e da localização dos perfis.",
-      "id": "ec1d4297ab8f",
-      "fonte": "pncp-gestao-frota",
-      "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
+      "motivo": "Software genérico de gestão pública municipal, restrito a Rio Bananal/ES; fora do foco de qualquer perfil.",
+      "id": "667c6267dfd2",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-04T14:06:59-03:00"
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Edital nº 205/2026 – Município de Nova Veneza/SC",
@@ -1135,8 +1050,25 @@
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
     },
     {
-      "titulo": "Edital nº PE045/2026 – Município de Campo Formoso/BA",
-      "resumo": "Pregão eletrônico para solução tecnológica integrada destinada à modernização da gestão pública municipal.",
+      "titulo": "Edital nº 44/2026 – Pregão Eletrônico (Águas Lindas de Goiás/GO)",
+      "resumo": "Registro de preços para locação de sistema integrado de gestão educacional (reconhecimento facial, presença automática, notificações via WhatsApp) para a rede municipal de ensino.",
+      "prazo": "2026-12-21",
+      "valor": "R$ 3.387.600,00",
+      "link": "https://pncp.gov.br/app/editais/01616520000196/2026/154",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação municipal de software de gestão escolar básico; não envolve IA, geoprocessamento, fintech ou equipamentos de alimentação, e é restrita a Águas Lindas de Goiás/GO.",
+      "id": "8507f2fa8930",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
+    },
+    {
+      "titulo": "Edital nº PE045/2026 – Pregão Eletrônico (Campo Formoso/BA)",
+      "resumo": "Solução tecnológica integrada para modernização da gestão pública municipal de Campo Formoso.",
       "prazo": "2026-12-21",
       "valor": "R$ 381.527,36",
       "link": "https://pncp.gov.br/app/editais/13908702000110/2026/219",
@@ -1144,12 +1076,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação municipal na Bahia para sistema de gestão pública, sem ligação com os perfis do DF.",
-      "id": "8be2751963bc",
-      "fonte": "pncp-gestao-frota",
-      "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
+      "motivo": "Licitação de ERP municipal genérico, restrita a Campo Formoso/BA; sem relação com os perfis.",
+      "id": "2dcefc78653d",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-04T14:06:59-03:00"
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Edital nº 000024/2026 – Município de Jaguaré/ES",
@@ -1167,6 +1099,25 @@
       "fonte_nome": "PNCP – licitações de gestão de frota e abastecimento",
       "categoria": "licitacao",
       "primeiro_visto": "2026-12-04T14:06:59-03:00"
+    },
+    {
+      "titulo": "Edital nº 036/2026 – Pregão Eletrônico (Simões Filho/BA) – Sistema Integrado de Gestão de Meio Ambiente",
+      "resumo": "Licenciamento temporário de sistema integrado de gestão de meio ambiente (web) para a Secretaria Municipal de Meio Ambiente e Sustentabilidade de Simões Filho.",
+      "prazo": "2026-12-22",
+      "valor": "R$ 122.577,47",
+      "link": "https://pncp.gov.br/app/editais/13927827000197/2026/152",
+      "documentos": [
+        "https://pncp.gov.br/app/editais/13927827000197/2026/149"
+      ],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Software administrativo de gestão ambiental (não é IA/geoprocessamento/sensoriamento remoto) e é restrito a Simões Filho/BA, fora do escopo da OZ.",
+      "id": "1a45a3c5d1c7",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Edital nº 45/2026 – Prefeitura de Tarauacá/AC",
@@ -1203,8 +1154,8 @@
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
     },
     {
-      "titulo": "Edital nº 19/2026 – SEFAZ-PI (CPSI, Teresina/PI)",
-      "resumo": "Licitação especial para celebração de Contrato Público de Solução Inovadora (CPSI), contratando pessoa física ou jurídica, isoladamente ou em consórcio de até duas empresas, para desenvolver e qualificar tecnologicamente uma solução inovadora que resolva um desafio da SEFAZ-PI voltado a públicos distintos da secretaria.",
+      "titulo": "Edital nº 19/2026 – CPSI SEFAZ-PI",
+      "resumo": "Licitação especial de Contrato Público de Solução Inovadora (CPSI) da Secretaria da Fazenda do Piauí, para contratar pessoa física ou jurídica (isolada ou em consórcio de até 2 empresas) que desenvolva e comprove solução tecnológica inovadora para desafios públicos da SEFAZ-PI.",
       "prazo": "2026-12-23",
       "valor": "R$ 200.000,00",
       "link": "https://pncp.gov.br/app/editais/06553556000191/2026/23",
@@ -1214,14 +1165,14 @@
       "perfis": [
         "oz"
       ],
-      "motivo": "OZ atua em compras públicas de inovação (CPSI), mas o desafio da SEFAZ-PI não tem tema específico (IA/dados/geotec) definido no texto, tornando-o uma oportunidade ampla.",
-      "id": "9da82941f1a8",
+      "motivo": "CPSI amplo de desenvolvimento tecnológico aberto nacionalmente a empresas; a OZ é elegível como empresa de tecnologia, mas o tema específico do desafio da SEFAZ-PI não é detalhado no texto.",
+      "id": "dbbb6e8e3391",
       "fonte": "pncp-cpsi",
       "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
       "categoria": "ppp",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00",
       "verificacao_hash": "bbb5158c",
-      "verificado_em": "2026-11-29T14:00:27-03:00",
+      "verificado_em": "2026-12-05T14:18:53-03:00",
       "docs_verificados": [],
       "requisitos": "edital completo não acessível; confira os requisitos no link",
       "avisado": true
@@ -1244,8 +1195,25 @@
       "primeiro_visto": "2026-12-02T02:55:32-03:00"
     },
     {
-      "titulo": "Edital de Chamamento Público nº 191/2026 – CAU/SP (CPSI, Provas de Conceito)",
-      "resumo": "Chamamento para celebração de Contratos Públicos de Solução Inovadora (CPSI) com execução de Provas de Conceito (PoC), destinadas a validar abordagens tecnológicas de apoio à fiscalização do CAU/SP, incluindo identificação de irregularidades em ambientes digitais e organização/análise de informações para tomada de decisão institucional.",
+      "titulo": "Edital nº 188/2026 – Pregão Eletrônico (Piracicaba/SP)",
+      "resumo": "Licença de uso de software — sistema integrado de gestão escolar para a rede municipal de Piracicaba.",
+      "prazo": "2026-12-29",
+      "valor": "R$ 5.870.666,65",
+      "link": "https://pncp.gov.br/app/editais/46341038000129/2026/412",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação de software de gestão escolar restrita a Piracicaba/SP; sem ligação com os perfis monitorados.",
+      "id": "8b8591eb0026",
+      "fonte": "pncp-sistemas-gestao",
+      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
+    },
+    {
+      "titulo": "Edital de Chamamento Público nº 191/2026 – CPSI CAU/SP",
+      "resumo": "Chamamento público em modalidade de Credenciamento para contratar soluções inovadoras (CPSI) com execução de Provas de Conceito voltadas a identificar irregularidades em ambientes digitais e organizar/analisar informações para apoio à fiscalização profissional do CAU/SP.",
       "prazo": "2027-01-05",
       "valor": "R$ 200.000,00",
       "link": "https://pncp.gov.br/app/editais/15131560000152/2026/86",
@@ -1255,17 +1223,12 @@
       "perfis": [
         "oz"
       ],
-      "motivo": "Tema de IA e análise de dados para detectar irregularidades e apoiar decisões bate diretamente com o foco da OZ em IA/dados, edital nacional sem restrição de local.",
-      "id": "80fd6a295d10",
+      "motivo": "Desafio de IA/análise de dados para detecção de irregularidades digitais é tema central de atuação da OZ em inteligência artificial e dados.",
+      "id": "154e2d77e509",
       "fonte": "pncp-cpsi",
       "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
       "categoria": "ppp",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00",
-      "verificacao_hash": "bbb5158c",
-      "verificado_em": "2026-11-27T15:16:56-03:00",
-      "docs_verificados": [],
-      "requisitos": "edital completo não acessível; confira os requisitos no link",
-      "avisado": true
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
@@ -1321,23 +1284,6 @@
       "categoria": "federal",
       "primeiro_visto": "2026-10-23T16:56:52-03:00",
       "avisado": true
-    },
-    {
-      "titulo": "Edital nº 018/2026 (PREVIPALMAS - Palmas/TO)",
-      "resumo": "Contratação de solução integrada para operações de crédito consignado e sistema integrado de gestão para o instituto de previdência de Palmas/TO.",
-      "prazo": "2027-01-20",
-      "valor": null,
-      "link": "https://pncp.gov.br/app/editais/24851511000185/2026/608",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Licitação de previdência municipal em TO, sem relação com os perfis do DF.",
-      "id": "4a3527a4ac47",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-11-27T15:16:56-03:00"
     },
     {
       "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
@@ -1562,9 +1508,9 @@
       "categoria": "federal",
       "primeiro_visto": "2026-10-26T13:45:09-03:00",
       "avisado": true,
-      "requisitos": "Docente/pesquisador vinculado a programa de pós-graduação de IES brasileira integrante de projeto conjunto de pesquisa aprovado com universidade membro da AUGM; indicação para bolsa de pós-doutorado/doutorado sanduíche no exterior ocorre após aprovação do projeto pelo coordenador.",
+      "requisitos": "Projeto conjunto de pesquisa entre programa de pós-graduação de IES brasileira e universidade membro da AUGM, aprovado via proponente institucional; bolsista de pós-doutorado deve ser docente/pesquisador vinculado ao PPG, indicado dentro do projeto aprovado, com mobilidade para instituição no exterior.",
       "verificado": true,
-      "verificado_em": "2026-11-27T15:16:56-03:00",
+      "verificado_em": "2026-12-05T14:18:53-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
     },
@@ -1636,6 +1582,40 @@
       "fonte_nome": "ESA EO4Society",
       "categoria": "internacional",
       "primeiro_visto": "2026-12-03T07:22:16-03:00"
+    },
+    {
+      "titulo": "Aviso de Sessão Pública nº 07/2026",
+      "resumo": "Licitação da Embratur para contratação de serviços especializados (produção audiovisual/comunicação), com base na Lei nº 12.232/2010; processo já encerrado (sessão realizada em 13/11/2026).",
+      "prazo": null,
+      "valor": null,
+      "link": "https://embratur.com.br/arquivo/Aviso-Sessao-Publica-08-2026",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação de serviços de comunicação/audiovisual já encerrada; não se aplica a nenhum perfil.",
+      "id": "3263a0d3256c",
+      "fonte": "embratur",
+      "fonte_nome": "Embratur (inclui EmbraturLAB)",
+      "categoria": "turismo",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
+    },
+    {
+      "titulo": "Aviso de Sessão Pública nº 08/2026",
+      "resumo": "Licitação da Embratur para contratação de serviços especializados de produção audiovisual (filmes para a campanha Feel Brasil/VisitBrasil), com base na Lei nº 12.232/2010.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://embratur.com.br/arquivo/Briefing-Sessao-Publica_Filmes_Embratur_FEEL_BRASIL_VisitBrasil-2",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação de serviços de produção audiovisual para a Embratur; não se aplica a pesquisa, IA/geo, fintech ou alimentação.",
+      "id": "6c9948e68cdb",
+      "fonte": "embratur",
+      "fonte_nome": "Embratur (inclui EmbraturLAB)",
+      "categoria": "turismo",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "CAPES/CNJ - Apoio a Pesquisas Judiciárias Constitucionais",
@@ -2250,6 +2230,38 @@
       "fonte_nome": "Ministério do Turismo",
       "categoria": "turismo",
       "primeiro_visto": "2026-11-06T13:00:46-03:00"
+    },
+    {
+      "titulo": "Edital de Concorrência nº 90001/2026",
+      "resumo": "Licitação para contratação de empresa de Comunicação Corporativa e Relações Públicas em território nacional para a Embratur; processo já em fase de julgamento das propostas (atas, diligências e esclarecimentos publicados).",
+      "prazo": null,
+      "valor": null,
+      "link": "https://embratur.com.br/arquivo/Edital-Concorrencia-90001-2026",
+      "documentos": [
+        "https://embratur.com.br/arquivo/Pedido-de-Esclarecimento-n-02_Resposta",
+        "https://embratur.com.br/arquivo/combinepdf-18",
+        "https://embratur.com.br/arquivo/Edital-Sorteio-Subcomissao-Tecnica-Concorrencia-90001-A-2026",
+        "https://embratur.com.br/arquivo/Ata-de-Sessao",
+        "https://embratur.com.br/arquivo/Ata-e-anexos",
+        "https://embratur.com.br/arquivo/Aviso-Segunda-Sessao-Publica-Concorrencia-n-90001_2026",
+        "https://embratur.com.br/arquivo/01.-Ata-da-Segunda-Sessao-Publica_Concorrencia-90001_2026",
+        "https://embratur.com.br/arquivo/02.-Lista-de-Credenciamento-e-Presenca_v2",
+        "https://embratur.com.br/arquivo/03.-Planilha-de-notas-consolidadas",
+        "https://embratur.com.br/arquivo/04.-Ata-Julgamento-Involucro-I",
+        "https://embratur.com.br/arquivo/05.-Ata-Julgamento-Involucro-III",
+        "https://embratur.com.br/arquivo/06.-E-mail-Diligencia-CEL-Ata-Julgamento-Involucro-III",
+        "https://embratur.com.br/arquivo/07.-E-mail-Resposta-Subcomissao-Tecnica",
+        "https://embratur.com.br/arquivo/Aviso-01-2026-Errata_Retificacao"
+      ],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação para contratação de agência de comunicação/relações públicas; não corresponde a pesquisa, tecnologia/IA, fintech ou alimentação, e já está em fase avançada de julgamento.",
+      "id": "52eed778964a",
+      "fonte": "embratur",
+      "fonte_nome": "Embratur (inclui EmbraturLAB)",
+      "categoria": "turismo",
+      "primeiro_visto": "2026-12-05T14:18:53-03:00"
     },
     {
       "titulo": "Estudos de Ingressantes das Licenciaturas",
@@ -2932,7 +2944,7 @@
       "avisado": true,
       "requisitos": "edital completo não encontrado",
       "verificado": true,
-      "verificado_em": "2026-11-27T15:16:56-03:00",
+      "verificado_em": "2026-12-05T14:18:53-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": []
     },
