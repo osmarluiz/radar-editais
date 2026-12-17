@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T16:00:36-03:00",
+  "atualizado_em": "2026-12-17T12:12:02-03:00",
   "editais": [
     {
       "titulo": "EDITAL DPI/DEX/DPG/DEG Nº 003/2026",
@@ -26,13 +26,12 @@
     },
     {
       "titulo": "Chamada CONFAP-FAPDF Marie Sklodowska-Curie Intercâmbio de Pessoal 2026 (MSCA-SE 2026)",
-      "resumo": "Chamada CONFAP-FAPDF de intercâmbio de pessoal de pesquisa no âmbito das ações Marie Sklodowska-Curie (MSCA Staff Exchanges). A página não detalha o público nem o valor.",
+      "resumo": "Chamada internacional CONFAP-FAPDF de intercâmbio de pessoal no âmbito das ações Marie Sklodowska-Curie. O texto da página não detalha público nem valores.",
       "prazo": "2026-05-12",
       "valor": "Até € 5.000,00 por proposta (convertidos em reais); total de € 10.000,00 para até 2 projetos. Cobre passagens, seguro-viagem e diárias para visitas de 1 a 12 meses.",
       "link": "https://www.fap.df.gov.br/documents/d/fap/chamada-confap-fapdf-msca-se-2026-pdf",
       "documentos": [
-        "https://www.fap.df.gov.br/documents/d/fap/extrato-de-1-retificacao-chamada-confap-fapdf-marie-sklodowska-curie-pdf",
-        "https://www.fap.df.gov.br/documents/d/fap/extrato-da-pdf"
+        "https://www.fap.df.gov.br/documents/d/fap/extrato-de-1-retificacao-chamada-confap-fapdf-marie-sklodowska-curie-pdf"
       ],
       "aberto": false,
       "relevancia": "baixa",
@@ -414,23 +413,6 @@
       "docs_verificados": []
     },
     {
-      "titulo": "Edital nº 021/2026 – Pregão Eletrônico, Município de América Dourada/BA",
-      "resumo": "Pregão para locação de sistema customizável de gestão de contratações públicas para a prefeitura de América Dourada/BA. É uma compra comum de software, não um CPSI nem fomento.",
-      "prazo": "2026-12-14",
-      "valor": null,
-      "link": "https://pncp.gov.br/app/editais/13891536000196/2026/31",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "É um pregão municipal comum na Bahia, sem relação com inovação e sem ligação direta com os perfis.",
-      "id": "852da57ef33c",
-      "fonte": "pncp-cpsi",
-      "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
-      "categoria": "ppp",
-      "primeiro_visto": "2026-12-11T22:38:36-03:00"
-    },
-    {
       "titulo": "Chamada institucional Fulbright DAI (Distinguished Awards in Teaching Program for International Teachers)",
       "resumo": "Programa de aperfeiçoamento para professores de língua inglesa das redes estaduais; a Comissão Fulbright recebe adesão das SEDUCs até 17/12/2026.",
       "prazo": "2026-12-17",
@@ -448,25 +430,8 @@
       "primeiro_visto": "2026-11-20T14:01:51-03:00"
     },
     {
-      "titulo": "Edital nº 003/2026 – SAAE Divinolândia de Minas",
-      "resumo": "Registro de preços para aquisição de material elétrico para o SAAE de Divinolândia de Minas/MG.",
-      "prazo": "2026-12-17",
-      "valor": "R$ 368.104,32",
-      "link": "https://pncp.gov.br/app/editais/20218988000177/2026/2",
-      "documentos": [],
-      "aberto": true,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Compra de material elétrico em MG, fora do tema; sem aderência.",
-      "id": "a3994f3bdc3f",
-      "fonte": "pncp-erp",
-      "fonte_nome": "PNCP – licitações de ERP",
-      "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
-    },
-    {
       "titulo": "Edital nº 43/2026 – Município de Flórida/PR",
-      "resumo": "Pregão eletrônico para solução integrada de gestão pública municipal (ERP) em web/nuvem para Flórida/PR.",
+      "resumo": "Fornecimento, implantação e suporte de ERP de gestão pública municipal em web/nuvem.",
       "prazo": "2026-12-17",
       "valor": "R$ 1.039.183,62",
       "link": "https://pncp.gov.br/app/editais/75772400000114/2026/116",
@@ -474,7 +439,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação de ERP municipal no PR; sem aderência.",
+      "motivo": "ERP municipal no PR, que encerra hoje, sem relação com os perfis.",
       "id": "544e692909d0",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
@@ -516,8 +481,25 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
+      "titulo": "Edital de Chamamento Público nº 09/2026 – Patrocínio do Festival Cultural 2027",
+      "resumo": "Seleção de pessoas jurídicas interessadas em patrocinar financeiramente o Festival Cultural 2027 da Embratur, em troca de contrapartidas de marca e divulgação.",
+      "prazo": "2026-12-18",
+      "valor": null,
+      "link": "https://embratur.com.br/arquivo/Edital-09-2026-Retificado",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "A empresa paga para patrocinar, então não é fonte de financiamento para nenhum dos perfis.",
+      "id": "86e9f8425380",
+      "fonte": "embratur",
+      "fonte_nome": "Embratur (inclui EmbraturLAB)",
+      "categoria": "turismo",
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
+    },
+    {
       "titulo": "Edital nº 13/2026 – Departamento Municipal de Energia de Ijuí/RS",
-      "resumo": "Registro de preços para equipamentos de comunicação e telemetria para medição inteligente de energia elétrica em Ijuí/RS.",
+      "resumo": "Equipamentos de comunicação e telemetria para medição inteligente de energia elétrica (registro de preços).",
       "prazo": "2026-12-18",
       "valor": "R$ 2.185.494,60",
       "link": "https://pncp.gov.br/app/editais/95289500000100/2026/170",
@@ -525,7 +507,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Compra de equipamentos de telemetria no RS; sem aderência.",
+      "motivo": "Compra de telemetria no RS, restrita a fornecedores de hardware e fora dos perfis.",
       "id": "eaf8157db0f1",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
@@ -550,8 +532,8 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
-      "titulo": "Edital nº 09/2026 – CONDER (Bahia)",
-      "resumo": "Pregão para serviços contábeis, financeiros e tributários de equiparação do plano de contas e adequação à Reforma Tributária da CONDER/BA.",
+      "titulo": "Edital nº 09/2026 – CONDER (Estado da Bahia)",
+      "resumo": "Serviços contábeis, financeiros e tributários para equiparação do plano de contas e adequação à Reforma Tributária.",
       "prazo": "2026-12-21",
       "valor": "R$ 1.325.000,00",
       "link": "https://pncp.gov.br/app/editais/13937032000160/2026/3227",
@@ -559,12 +541,29 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Serviço contábil de empresa estadual da BA; sem aderência.",
-      "id": "5c9202c10a27",
+      "motivo": "Serviço contábil para órgão da Bahia, sem aderência aos perfis.",
+      "id": "ea83e1d17384",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
+    },
+    {
+      "titulo": "Edital nº PE045/2026 – Município de Campo Formoso (BA)",
+      "resumo": "Pregão eletrônico para contratação de empresa que forneça solução tecnológica integrada para modernização da gestão pública municipal.",
+      "prazo": "2026-12-21",
+      "valor": "R$ 381.527,36",
+      "link": "https://pncp.gov.br/app/editais/13908702000110/2026/219",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Pregão comum de software para município da Bahia, sem relação com CPSI/inovação; fora do DF e sem tema dos perfis.",
+      "id": "abad57f7be4f",
+      "fonte": "pncp-cpsi",
+      "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
+      "categoria": "ppp",
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Edital nº 0036/2026 – Sistema Integrado de Gestão de Meio Ambiente (SEMMAS) – Simões Filho/BA (suspenso)",
@@ -601,8 +600,8 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
-      "titulo": "Edital nº 1051/2026 – Governo do Estado do Ceará (ERP SaaS)",
-      "resumo": "Pregão para solução integrada de gestão corporativa (ERP) SaaS por 36 meses, com customização e suporte, para o Governo do Ceará.",
+      "titulo": "Edital nº 1051/2026 – Governo do Estado do Ceará",
+      "resumo": "Solução de ERP corporativo SaaS por 36 meses, com licenciamento, customização e suporte.",
       "prazo": "2026-12-23",
       "valor": null,
       "link": "https://pncp.gov.br/app/editais/07954480000179/2026/27789",
@@ -610,16 +609,16 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Compra de ERP pelo governo do CE; sem aderência aos perfis.",
-      "id": "7020c32a0277",
+      "motivo": "Compra de ERP pelo governo do CE, sem aderência a nenhum perfil.",
+      "id": "0b57891f6c1c",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Edital nº 19/2026 – CPSI SEFAZ-PI",
-      "resumo": "Licitação especial para um Contrato Público de Solução Inovadora (CPSI) da Secretaria da Fazenda do Piauí. Contrata pessoa física ou jurídica, ou consórcio de até 2 empresas, para desenvolvimento e qualificação tecnológica que comprovem uma solução inovadora para um desafio público.",
+      "resumo": "Licitação especial para Contrato Público de Solução Inovadora (CPSI) para desenvolvimento e qualificação tecnológica de solução inovadora para desafios da Secretaria da Fazenda do Piauí.",
       "prazo": "2026-12-23",
       "valor": "R$ 200.000,00",
       "link": "https://pncp.gov.br/app/editais/06553556000191/2026/23",
@@ -642,8 +641,8 @@
       "docs_verificados": []
     },
     {
-      "titulo": "Edital nº 202632103/2026 – ETICE (Ceará)",
-      "resumo": "Pregão para contratação de solução de ERP com licenciamento, instalação, treinamento, suporte e novas funcionalidades pela Empresa de Tecnologia da Informação do Ceará.",
+      "titulo": "Edital nº 202632103/2026 – ETICE (Estado do Ceará)",
+      "resumo": "Contratação de solução de ERP com licenciamento, instalação, treinamento, suporte e novas funcionalidades.",
       "prazo": "2026-12-23",
       "valor": null,
       "link": "https://pncp.gov.br/app/editais/07954480000179/2026/27728",
@@ -651,16 +650,16 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Compra de ERP no CE; sem aderência aos perfis.",
-      "id": "66f9d750138b",
+      "motivo": "Compra de ERP no CE, fora do foco dos perfis.",
+      "id": "4ef1aad5c6a8",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
-      "titulo": "Edital nº 45/2026 – Solução integrada de gestão pública municipal (ERP) – Rio Branco/AC",
-      "resumo": "Pregão eletrônico para licenciamento de ERP municipal em modelo on-premise para Rio Branco/AC.",
+      "titulo": "Edital nº 45/2026 – Pregão Eletrônico – Município de Rio Branco/AC",
+      "resumo": "Licenciamento de solução integrada de gestão pública municipal (ERP) on-premise.",
       "prazo": "2026-12-23",
       "valor": "R$ 8.801.149,59",
       "link": "https://pncp.gov.br/app/editais/04034583000122/2026/198",
@@ -668,12 +667,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação municipal de ERP no AC, fora do DF e sem aderência temática.",
-      "id": "15754b2f4208",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "motivo": "Compra de ERP municipal no Acre, fora do foco dos perfis.",
+      "id": "276926149ea5",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T16:00:36-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Edital nº 52PR2026/2026 – Sistema integrado de gestão da saúde pública – Pinheiro Preto/SC",
@@ -744,6 +743,23 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
+      "titulo": "Edital de Chamamento Público nº 10/2026 – Feiras multiprodutos 1º semestre 2027",
+      "resumo": "Seleção e inscrição de interessados em participar das feiras multiprodutos do primeiro semestre de 2027 da Agenda de Promoção Comercial da Embratur.",
+      "prazo": "2026-12-30",
+      "valor": null,
+      "link": "https://embratur.com.br/arquivo/Edital-de-Chamamento-Publico-10_2026",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "É para participação em feiras de promoção comercial, não financiamento; a ligação com a CashPago seria só hipotética.",
+      "id": "b0aa1e9c4710",
+      "fonte": "embratur",
+      "fonte_nome": "Embratur (inclui EmbraturLAB)",
+      "categoria": "turismo",
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
+    },
+    {
       "titulo": "Edital nº 059/2026 – Sistema integrado de gestão pública municipal – Jaguaquara/BA",
       "resumo": "Pregão eletrônico para locação de sistema de gestão pública municipal com implantação e suporte em Jaguaquara/BA.",
       "prazo": "2026-12-30",
@@ -795,8 +811,8 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
-      "titulo": "Edital nº LE 2026/26 – BB Tecnologia e Serviços (ONESOURCE Tax One)",
-      "resumo": "Pregão eletrônico para suporte, consultoria e sustentação da solução ONESOURCE Tax One e integrações com SAP S/4HANA, na migração para novo ERP.",
+      "titulo": "Edital nº LE 2026/26 – BB Tecnologia e Serviços (Brasília/DF)",
+      "resumo": "Suporte, consultoria e sustentação do ONESOURCE Tax One e integrações com SAP S/4HANA na migração para o novo ERP.",
       "prazo": "2026-12-30",
       "valor": null,
       "link": "https://pncp.gov.br/app/editais/42318949001318/2026/79",
@@ -804,16 +820,16 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Órgão em Brasília, mas serviço de consultoria SAP/tributário, sem ligação com IA ou geoprocessamento da OZ.",
-      "id": "a517821158b8",
+      "motivo": "Consultoria fiscal/SAP no DF, longe do foco em IA e geotecnologia da OZ.",
+      "id": "2823f84360c6",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Edital nº 00232/2026 – Município de Taboão da Serra/SP",
-      "resumo": "Pregão eletrônico para licença de uso de sistema eletrônico ERP para Taboão da Serra/SP.",
+      "resumo": "Licença de uso de sistema eletrônico ERP para o município.",
       "prazo": "2026-12-31",
       "valor": "R$ 5.814.858,32",
       "link": "https://pncp.gov.br/app/editais/46523122000163/2026/317",
@@ -821,7 +837,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação de ERP municipal em SP; sem aderência.",
+      "motivo": "Licitação de ERP municipal em SP, sem relação com os perfis.",
       "id": "610909f81dfe",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
@@ -871,32 +887,27 @@
       "docs_verificados": []
     },
     {
-      "titulo": "Edital de Chamamento Público nº 191/2026 – CPSI com Provas de Conceito (CAU/SP)",
-      "resumo": "Credenciamento para CPSI com Provas de Conceito, para soluções inovadoras de apoio à fiscalização profissional do CAU/SP. Cobre identificação de possíveis irregularidades em ambientes digitais e organização e análise de informações para apoiar decisões.",
+      "titulo": "Edital de Chamamento Público nº 191/2026 – CPSI CAU/SP",
+      "resumo": "Chamamento para CPSI com Provas de Conceito de soluções para apoio à fiscalização profissional do CAU/SP: identificação de irregularidades em ambientes digitais e organização/análise de informações para decisão.",
       "prazo": "2027-01-05",
-      "valor": "R$ 200.000,00 (valor total estimado)",
+      "valor": "R$ 200.000,00",
       "link": "https://pncp.gov.br/app/editais/15131560000152/2026/86",
       "documentos": [],
       "aberto": true,
-      "relevancia": "alta",
+      "relevancia": "media",
       "perfis": [
         "oz"
       ],
-      "motivo": "Serve à OZ: CPSI de IA e dados, sem restrição de local no texto, e pode ser feito por empresa de tecnologia.",
-      "id": "3c32da7c44f0",
+      "motivo": "Conselho federal/regional em CPSI sem restrição de local no texto; a OZ (IA e dados) poderia propor solução de análise de informações e detecção de irregularidades.",
+      "id": "154e2d77e509",
       "fonte": "pncp-cpsi",
       "fonte_nome": "PNCP – contratações de solução inovadora (CPSI)",
       "categoria": "ppp",
-      "primeiro_visto": "2026-12-11T22:38:36-03:00",
-      "verificacao_hash": "bbb5158c",
-      "verificado_em": "2026-12-11T22:38:36-03:00",
-      "docs_verificados": [],
-      "requisitos": "edital completo não acessível; confira os requisitos no link",
-      "avisado": true
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
-      "titulo": "Edital nº 0031/2026 – Sistema Integrado de Gestão Pública (ERP) – Almenara/MG",
-      "resumo": "Pregão eletrônico para locação de ERP web para o município de Almenara/MG.",
+      "titulo": "Edital nº 0031/2026 – Pregão Eletrônico – Município de Almenara/MG",
+      "resumo": "Locação de sistema integrado de gestão pública (ERP) web com implantação, migração, treinamento e suporte para o município.",
       "prazo": "2027-01-05",
       "valor": "R$ 1.157.634,38",
       "link": "https://pncp.gov.br/app/editais/18349894000195/2026/82",
@@ -904,12 +915,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação municipal de ERP em MG, restrita a outro município e sem aderência aos perfis.",
-      "id": "ba1bcb0ec4fb",
-      "fonte": "pncp-sistemas-gestao",
-      "fonte_nome": "PNCP – licitações de sistema integrado de gestão",
+      "motivo": "ERP municipal em MG, fora do foco e do local dos perfis.",
+      "id": "1e602fa5d450",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T16:00:36-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Edital nº 15/2026 – Sistemas integrados de gestão pública municipal – Cocos/BA",
@@ -963,8 +974,8 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
-      "titulo": "Edital nº 1/2027 – Desenvolve Roraima",
-      "resumo": "Pregão eletrônico para serviços de proteção ao crédito via API integrada ao ERP da Agência de Fomento de Roraima.",
+      "titulo": "Edital nº 1/2027 – Agência de Fomento de Roraima (Desenvolve Roraima)",
+      "resumo": "Serviços de proteção ao crédito via API integrada ao ERP da agência.",
       "prazo": "2027-01-06",
       "valor": null,
       "link": "https://pncp.gov.br/app/editais/03058464000147/2027/1",
@@ -972,12 +983,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Contratação de serviço de consulta de crédito para agência de RR; não é oportunidade de fomento nem aderente a algum perfil.",
-      "id": "49fa4fa5a456",
+      "motivo": "Contratação de consulta de crédito em RR; a CashPago não é elegível pelo local nem pelo objeto.",
+      "id": "c4ec48a0eb63",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Edital nº 1/2027 – Pregão Eletrônico (Câmara Municipal de Dourados/MS)",
@@ -998,7 +1009,7 @@
     },
     {
       "titulo": "Edital nº PE 040/26 – São Paulo Turismo (SPTuris)",
-      "resumo": "Pregão eletrônico para sustentação, correção e atualização do ERP TOTVS Protheus, incluindo adequação à Reforma Tributária, para a São Paulo Turismo S.A.",
+      "resumo": "Serviços de sustentação e atualização do ERP TOTVS Protheus, incluindo adequação à Reforma Tributária.",
       "prazo": "2027-01-06",
       "valor": "R$ 372.960,00",
       "link": "https://pncp.gov.br/app/editais/62002886000160/2027/1",
@@ -1006,7 +1017,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Serviço de TI sobre ERP TOTVS de órgão de SP; CashPago atua em fintech de turismo, mas não é fomento nem tem tema direto.",
+      "motivo": "Serviço de TI de ERP Protheus em SP; é do setor de turismo, mas não é inovação ou fintech nem aberto ao DF em especial.",
       "id": "b9fcffdb2c1f",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
@@ -1102,8 +1113,25 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
+      "titulo": "Edital nº 100/2026 – Pregão Eletrônico – Município de São Vicente/SP",
+      "resumo": "Contratação de manutenção, suporte e sustentação dos módulos do ERP público municipal e desenvolvimento dos módulos de RH e Administrativos.",
+      "prazo": "2027-01-08",
+      "valor": "R$ 7.003.499,97",
+      "link": "https://pncp.gov.br/app/editais/46177523000109/2026/312",
+      "documentos": [],
+      "aberto": true,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Licitação de ERP municipal em SP, não é fomento e nenhum perfil tem foco no tema.",
+      "id": "1fdcd02b3efa",
+      "fonte": "pncp-erp",
+      "fonte_nome": "PNCP – licitações de ERP",
+      "categoria": "licitacao",
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
+    },
+    {
       "titulo": "Edital nº PCE 373/2026 – Município de Rio do Sul/SC",
-      "resumo": "Pregão eletrônico para solução de ERP web em nuvem, licenciamento sem limite de usuários, para Rio do Sul/SC.",
+      "resumo": "Fornecimento de ERP de gestão pública em nuvem, sem limite de usuários.",
       "prazo": "2027-01-08",
       "valor": "R$ 2.606.690,20",
       "link": "https://pncp.gov.br/app/editais/83102574000106/2026/630",
@@ -1111,7 +1139,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação de ERP municipal em SC; sem aderência aos perfis.",
+      "motivo": "ERP municipal em SC, sem relação com os perfis.",
       "id": "c6766e315bfc",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
@@ -1119,8 +1147,8 @@
       "primeiro_visto": "2026-12-16T00:48:46-03:00"
     },
     {
-      "titulo": "Edital nº 54/2026 – Município de Grandes Rios/PR",
-      "resumo": "Pregão eletrônico para licenciamento de ERP governamental SaaS para as secretarias de saúde, assistência social e educação de Grandes Rios/PR.",
+      "titulo": "Edital nº 54/2026 – Pregão Eletrônico – Município de Grandes Rios/PR",
+      "resumo": "Licenciamento de ERP governamental SaaS para as secretarias de saúde, assistência social e educação.",
       "prazo": "2027-01-12",
       "valor": "R$ 241.380,21",
       "link": "https://pncp.gov.br/app/editais/75741348000139/2026/160",
@@ -1128,12 +1156,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação de ERP restrita a município do PR; sem aderência aos perfis.",
-      "id": "c835960e50e5",
+      "motivo": "Compra de ERP municipal no PR, sem aderência a nenhum perfil.",
+      "id": "f2abe9a76f9b",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Edital nº R51/2026 – Sistema integrado de gestão pública (SaaS) – Várzea Paulista/SP",
@@ -1205,7 +1233,7 @@
     },
     {
       "titulo": "Edital nº PCE 95/2026 – Município de Apiúna/SC",
-      "resumo": "Pregão eletrônico para locação de sistema web integrado de gestão pública municipal em nuvem para Apiúna/SC.",
+      "resumo": "Locação de sistema web integrado de gestão pública municipal em nuvem, com implantação, suporte e treinamento.",
       "prazo": "2027-01-14",
       "valor": "R$ 491.070,85",
       "link": "https://pncp.gov.br/app/editais/79373767000116/2026/95",
@@ -1213,7 +1241,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Licitação de ERP municipal em SC; sem aderência.",
+      "motivo": "ERP municipal em SC, fora do foco dos perfis.",
       "id": "7d6e77d59990",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
@@ -1546,7 +1574,7 @@
     },
     {
       "titulo": "Chamada do CONFAP para apoio complementar à MSCA (Intercâmbio de Pessoal) 2027",
-      "resumo": "Chamada do CONFAP de apoio complementar a projetos MSCA Staff Exchanges (intercâmbio de pessoal), voltada à cooperação internacional de pesquisa. A página não traz detalhes de elegibilidade nem de prazo.",
+      "resumo": "Apoio complementar do CONFAP a participantes brasileiros de projetos MSCA Staff Exchanges (intercâmbio de pessoal) da União Europeia. A página não traz mais detalhes sobre o conteúdo.",
       "prazo": "2027-04-13",
       "valor": null,
       "link": "https://confap.org.br/pt/editais/121/chamada-do-confap-para-apoio-complementar-a-msca-intercambio-de-pessoal-2027",
@@ -1592,8 +1620,8 @@
       "docs_verificados": []
     },
     {
-      "titulo": "Edital de Chamamento Público nº 004/2026 – Município de Santarém/PA",
-      "resumo": "Credenciamento de empresas para exames de ultrassonografia nas unidades de saúde de Santarém/PA (menciona ERP apenas como sistema de regulação).",
+      "titulo": "Edital de Chamamento Público nº 004/2026 – Fundo Municipal de Saúde de Santarém/PA",
+      "resumo": "Credenciamento de empresas para exames de ultrassonografia nas unidades de saúde do município.",
       "prazo": "2027-08-20",
       "valor": null,
       "link": "https://pncp.gov.br/app/editais/05182233000176/2026/171",
@@ -1601,12 +1629,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Credenciamento de serviços de saúde no PA; sem aderência.",
-      "id": "5e2bf6d3bf50",
+      "motivo": "Credenciamento de serviço de saúde no PA, sem relação com os perfis.",
+      "id": "44af10c7fc10",
       "fonte": "pncp-erp",
       "fonte_nome": "PNCP – licitações de ERP",
       "categoria": "licitacao",
-      "primeiro_visto": "2026-12-16T00:48:46-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "2026 Google Carbon Removal and Superpollutant Elimination R&D Awards",
@@ -1712,8 +1740,25 @@
       "primeiro_visto": "2026-12-16T16:00:36-03:00"
     },
     {
+      "titulo": "CHAMADA MCI – MOBILITY CONFAP ITALY 2026",
+      "resumo": "Chamada de mobilidade científica CONFAP-Itália, publicada pela FAPDF. A página não detalha público nem valores.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://www.fap.df.gov.br/documents/d/fap/sei_216532652_chamada_publica_69-pdf",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "O resultado final foi publicado em 16/12/2026, então a chamada está encerrada.",
+      "id": "677243468c94",
+      "fonte": "fapdf-internacional",
+      "fonte_nome": "FAPDF (chamadas internacionais)",
+      "categoria": "fap",
+      "primeiro_visto": "2026-12-15T02:19:58-03:00"
+    },
+    {
       "titulo": "CPSI Nº 001/2026 – Desafio BNDES Inteligência de Dados em Saúde",
-      "resumo": "Contratação de teste de solução inovadora de inteligência de dados para organização, análise e avaliação em saúde suplementar e ocupacional, visando reduzir custos e aumentar a qualidade de saúde dos funcionários do BNDES.",
+      "resumo": "Contratação de teste de solução inovadora com ferramenta de inteligência de dados para organizar, analisar e avaliar saúde suplementar e ocupacional dos funcionários do BNDES, propondo planos de ação para reduzir custos e elevar a qualidade da saúde.",
       "prazo": null,
       "valor": null,
       "link": "https://www.worldlabs.org/opportunity/inteligencia-dados-saude",
@@ -1761,7 +1806,7 @@
     },
     {
       "titulo": "CPSI Nº 003/2025 – Desafio BNDES IA Jurídica",
-      "resumo": "Contratação de desenvolvimento de solução inovadora baseada em IA para apoiar a elaboração de manifestações jurídicas e petições em todos os ramos do Direito no Sistema BNDES, na modalidade especial da LC 182/2021.",
+      "resumo": "Contratação de desenvolvimento de solução inovadora baseada em IA para apoiar a elaboração de manifestações jurídicas e petições em todos os ramos do Direito, para todo o Sistema BNDES, na modalidade especial da LC 182/2021.",
       "prazo": null,
       "valor": null,
       "link": "https://www.worldlabs.org/opportunity/desafio-bndes-ia-juridica",
@@ -1844,57 +1889,38 @@
       "primeiro_visto": "2026-12-16T00:48:46-03:00"
     },
     {
-      "titulo": "Chamada Interna nº 02 para Projetos de Alto Impacto em Economia Circular – Petrobras",
-      "resumo": "Projetos de PD&I em economia circular de estruturas submarinas, demandados pela Petrobras, executados por Alianças de no mínimo duas Unidades Embrapii e ao menos uma empresa ou startup.",
+      "titulo": "Chamada Interna nº 02 – Projetos de Alto Impacto em Economia Circular (Petrobras)",
+      "resumo": "Projetos de PD&I em economia circular de estruturas submarinas, demandados pela Petrobras, executados por alianças de pelo menos 2 Unidades Embrapii e uma empresa ou startup. Atualizada em 09/12/2026.",
       "prazo": null,
-      "valor": "R$ 12 milhões (Petrobras), sem valor definido por projeto",
+      "valor": "R$ 12 milhões da Petrobras, sem valor prévio por projeto",
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/",
       "documentos": [],
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Tema (estruturas submarinas, óleo e gás) distante dos perfis e exige aliança com Unidades Embrapii.",
-      "id": "b0f8d7b6d1b6",
+      "motivo": "Tema de estruturas submarinas e exigência de alianças com Unidades Embrapii; sem ligação direta com IA/geotecnologia nem perfil elegível.",
+      "id": "b26d92784a43",
       "fonte": "embrapii",
       "fonte_nome": "EMBRAPII",
       "categoria": "inovacao",
-      "primeiro_visto": "2026-12-04T14:06:59-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
-      "titulo": "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI",
-      "resumo": "Apoio não reembolsável a projetos de PD&I de descarbonização em aço e cimento, via Aliança Tecnológica de no mínimo duas Unidades Embrapii e empresa industrial âncora. Submissão feita pela Unidade coordenadora; versão 1.1 publicada em 16/12/2026 revisou cronogramas e prazos.",
+      "titulo": "Chamada Interna nº 03 – Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento (GIZ/IKI)",
+      "resumo": "Recursos não reembolsáveis para projetos de PD&I de descarbonização em aço e cimento, feitos por aliança de pelo menos 2 Unidades Embrapii e uma empresa industrial âncora. A versão 1.1, de 16/12/2026, revisou duração, cronogramas e prazos de submissão.",
       "prazo": null,
-      "valor": "R$ 81 milhões no total; apoio máximo Embrapii-IKI de R$ 12,6 milhões por projeto",
+      "valor": "Valor global R$ 81 milhões; apoio máximo Embrapii-IKI de R$ 12,6 milhões por projeto",
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/",
       "documentos": [],
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Exige empresa âncora de aço/cimento e Unidades Embrapii; tema fora do foco dos perfis.",
-      "id": "392985ade3c8",
+      "motivo": "Exige empresa industrial de aço ou cimento e Unidades Embrapii; nenhum perfil é elegível.",
+      "id": "9450b51f5a2b",
       "fonte": "embrapii",
       "fonte_nome": "EMBRAPII",
       "categoria": "inovacao",
-      "primeiro_visto": "2026-12-04T14:06:59-03:00"
-    },
-    {
-      "titulo": "Chamada MCI – Mobility CONFAP Italy 2026",
-      "resumo": "Chamada de mobilidade internacional CONFAP–Itália, divulgada pela FAPDF. O resultado final saiu em 16/12/2026.",
-      "prazo": null,
-      "valor": null,
-      "link": "https://www.fap.df.gov.br/documents/d/fap/sei_216532652_chamada_publica_69-pdf",
-      "documentos": [
-        "https://www.fap.df.gov.br/documents/d/fap/visualizar_pdf-37-pdf"
-      ],
-      "aberto": false,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Já encerrada, com resultado final publicado em 16/12/2026.",
-      "id": "677243468c94",
-      "fonte": "fapdf-internacional",
-      "fonte_nome": "FAPDF (chamadas internacionais)",
-      "categoria": "fap",
-      "primeiro_visto": "2026-12-15T02:19:58-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Chamada Pública Bilateral Finep-CDTI",
@@ -1917,14 +1943,14 @@
       "primeiro_visto": "2026-12-09T20:31:43-03:00",
       "requisitos": "edital completo não encontrado",
       "verificado": true,
-      "verificado_em": "2026-12-09T20:31:43-03:00",
+      "verificado_em": "2026-12-17T12:12:02-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": [],
       "avisado": true
     },
     {
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética",
-      "resumo": "Credenciamento de até 1 Centro de Competência Embrapii em minerais críticos para transição energética, em parceria com MCTI/SETEC, vigência até 30/11/2030.",
+      "resumo": "Credenciamento de até 1 Centro de Competência Embrapii em minerais críticos para a transição energética, com vigência até 30/11/2030, em parceria com MCTI/SETEC.",
       "prazo": null,
       "valor": null,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2026/",
@@ -1932,7 +1958,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Restrito a ICTs e fora do tema dos perfis.",
+      "motivo": "Restrita a ICTs e fora do foco de qualquer perfil.",
       "id": "50e2c1272003",
       "fonte": "embrapii",
       "fonte_nome": "EMBRAPII",
@@ -1941,7 +1967,7 @@
     },
     {
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade Industrial",
-      "resumo": "Credenciamento de até 1 Centro de Competência Embrapii em IA para produtividade industrial, em parceria com MCTI/Setad, vigência até 30/11/2030. Voltado a ICTs/grupos de pesquisa.",
+      "resumo": "Credenciamento de até 1 Centro de Competência Embrapii em IA para produtividade industrial, com vigência até 30/11/2030, em parceria com MCTI/Setad. Destinada a grupos de pesquisa de ICTs.",
       "prazo": null,
       "valor": null,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2026/",
@@ -1949,7 +1975,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Destinado a ICTs/grupos de pesquisa para credenciamento; nem o pesquisador pessoa física nem a OZ (empresa) são proponentes elegíveis, apesar do tema IA.",
+      "motivo": "Restrita a ICTs/grupos de pesquisa para credenciamento; o tema IA bate, mas nem o pesquisador pessoa física nem a OZ (empresa) são proponentes elegíveis.",
       "id": "4a0909496f8e",
       "fonte": "embrapii",
       "fonte_nome": "EMBRAPII",
@@ -1958,7 +1984,7 @@
     },
     {
       "titulo": "Chamada Pública de Unidades Embrapii nº 01/2026 – 3 Institutos Federais",
-      "resumo": "Credenciamento de até 3 grupos de pesquisa de Institutos Federais como Unidades Embrapii (mais 3 em cadastro de reserva), para projetos de PD&I com empresas industriais.",
+      "resumo": "Credenciamento de até 3 grupos de pesquisa de Institutos Federais como Unidades Embrapii, mais 3 em cadastro de reserva, para projetos de PD&I com empresas industriais. Parceria com o MEC.",
       "prazo": null,
       "valor": null,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/",
@@ -1966,7 +1992,7 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Restrito a grupos de pesquisa de Institutos Federais; nenhum perfil é elegível.",
+      "motivo": "Exclusiva para Institutos Federais; nenhum perfil é elegível.",
       "id": "9bfe17055746",
       "fonte": "embrapii",
       "fonte_nome": "EMBRAPII",
@@ -2294,15 +2320,15 @@
       "perfis": [
         "oz"
       ],
-      "motivo": "Tema de tecnologia aplicada ao agro é afim ao foco da OZ em geoprocessamento/agro, mas exige parceria obrigatória com ICT e cooperativa.",
+      "motivo": "Serve à OZ (empresa brasileira de tecnologia/geoprocessamento, abrangência nacional); pesquisador pessoa física, CashPago e Ricco não se encaixam no tema nem no tipo de proponente.",
       "id": "20b136e5887b",
       "fonte": "finep",
       "fonte_nome": "FINEP",
       "categoria": "federal",
       "primeiro_visto": "2026-12-09T20:31:43-03:00",
-      "requisitos": "edital completo não encontrado",
+      "requisitos": "Empresa brasileira proponente de subvenção econômica, com parcerias entre empresas, ICTs e cooperativas; edital completo (itens, prazo e valores) não constava na página, só o resumo.",
       "verificado": true,
-      "verificado_em": "2026-12-09T20:31:43-03:00",
+      "verificado_em": "2026-12-17T12:12:02-03:00",
       "verificacao_hash": "bbb5158c",
       "docs_verificados": [],
       "avisado": true
@@ -2890,8 +2916,8 @@
       "primeiro_visto": "2026-12-16T00:48:46-03:00"
     },
     {
-      "titulo": "Programa Centelha 3 – Edital Alagoas",
-      "resumo": "Inscrições abertas para o Centelha 3 em Alagoas: subvenção econômica, bolsas, capacitação e suporte a ideias inovadoras de pessoas físicas que constituirão MEEPP no estado.",
+      "titulo": "Programa Centelha 3 - Alagoas (inscrições abertas)",
+      "resumo": "Subvenção econômica, bolsas de apoio técnico e capacitação para pessoas com ideias inovadoras que, se aprovadas, constituem uma ME/EPP em Alagoas. A página indica inscrições abertas apenas para Alagoas.",
       "prazo": null,
       "valor": null,
       "link": "https://materiais.programacentelha.com.br/al",
@@ -2899,12 +2925,12 @@
       "aberto": true,
       "relevancia": "baixa",
       "perfis": [],
-      "motivo": "Restrito a Alagoas (empresa sediada no estado); nenhum perfil em Brasília é elegível.",
-      "id": "68cc1f1a255e",
+      "motivo": "Restrito a Alagoas (empresa deve ter sede no estado); nenhum perfil é elegível, pois todos estão no DF.",
+      "id": "2fef332d9fdf",
       "fonte": "centelha",
       "fonte_nome": "Programa Centelha",
       "categoria": "inovacao",
-      "primeiro_visto": "2026-12-16T16:00:36-03:00"
+      "primeiro_visto": "2026-12-17T12:12:02-03:00"
     },
     {
       "titulo": "Programa Cátedra Jorge Amado",
