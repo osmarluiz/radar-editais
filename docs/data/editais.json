@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T12:49:31-03:00",
+  "atualizado_em": "2026-12-26T11:59:03-03:00",
   "editais": [
     {
       "titulo": "EDITAL DPI/DEX/DPG/DEG Nº 003/2026",
@@ -26,7 +26,7 @@
     },
     {
       "titulo": "Chamada CONFAP-FAPDF Marie Sklodowska-Curie Intercâmbio de Pessoal 2026 (Chamada MSCA-SE 2026)",
-      "resumo": "Chamada CONFAP-FAPDF ligada ao programa europeu Marie Sklodowska-Curie de intercâmbio de pessoal (MSCA Staff Exchanges). A página não detalha os itens financiados nem os requisitos do proponente.",
+      "resumo": "Chamada CONFAP-FAPDF ligada ao intercâmbio de pessoal das Ações Marie Sklodowska-Curie (MSCA-SE). A página não detalha o que é financiado nem os requisitos de elegibilidade.",
       "prazo": "2026-05-12",
       "valor": "Até € 5.000,00 por proposta (convertidos em reais); total de € 10.000,00 para até 2 projetos, cobrindo passagens, seguro-viagem e diárias em visitas de 1 a 12 meses",
       "link": "https://www.fap.df.gov.br/documents/d/fap/chamada-confap-fapdf-msca-se-2026-pdf",
@@ -1402,7 +1402,7 @@
     },
     {
       "titulo": "Chamada do CONFAP para apoio complementar à MSCA (Intercâmbio de Pessoal) 2027",
-      "resumo": "Chamada do CONFAP de apoio complementar ao programa europeu Marie Skłodowska-Curie Actions (MSCA), na modalidade Intercâmbio de Pessoal. A listagem não detalha o público, as FAPs participantes nem os itens financiados.",
+      "resumo": "Apoio complementar do CONFAP ao intercâmbio de pessoal das Ações Marie Skłodowska-Curie (MSCA). A página traz apenas o título, sem detalhar público, valores ou FAPs participantes.",
       "prazo": "2027-04-13",
       "valor": null,
       "link": "https://confap.org.br/pt/editais/121/chamada-do-confap-para-apoio-complementar-a-msca-intercambio-de-pessoal-2027",
@@ -1482,6 +1482,23 @@
       "primeiro_visto": "2026-12-25T12:49:31-03:00"
     },
     {
+      "titulo": "1ª chamada da Parceria de Matérias-Primas para a Transição Verde e Digital (RAMP)",
+      "resumo": "Primeira chamada da parceria sobre matérias-primas para a transição verde e digital (RAMP). A página não detalha público nem valores.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/112/1-chamada-da-parceria-de-materias-primas-para-a-transicao-verde-e-digital-ramp-",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Consta como finalizado na página.",
+      "id": "3c5a1d1a398e",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
+    },
+    {
       "titulo": "2026 Google Carbon Removal and Superpollutant Elimination R&D Awards",
       "resumo": "Programa de P&D da Google em colaboração com parceiros da indústria e academia para apoiar soluções científicas de remoção de carbono e eliminação de superpoluentes (ex.: meteorização acelerada de rochas, mitigação de superpoluentes).",
       "prazo": null,
@@ -1498,6 +1515,40 @@
       "categoria": "internacional",
       "primeiro_visto": "2026-10-26T16:30:53-03:00",
       "avisado": true
+    },
+    {
+      "titulo": "4ª Chamada Transnacional Conjunta da Parceria de Economia Azul Sustentável",
+      "resumo": "Chamada transnacional da Parceria de Economia Azul Sustentável. A página não detalha público nem valores.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/118/4-chamada-transnacional-conjunta-da-parceria-de-economia-azul-sustentavel-",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Consta como finalizado na página.",
+      "id": "281652faafd7",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
+    },
+    {
+      "titulo": "5ª Edição da chamada GCUB – Mob",
+      "resumo": "Quinta edição da chamada de mobilidade GCUB-Mob. A página não detalha público nem valores.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/115/5-edicao-da-chamada-gcub-mob",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Consta como finalizado na página.",
+      "id": "3d2b5d3becef",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
     },
     {
       "titulo": "African Research Fellowships Call 2026 (EO AFRICA)",
@@ -1683,6 +1734,23 @@
       "docs_verificados": []
     },
     {
+      "titulo": "Chamada CONFAP & CDTI 2026-2027",
+      "resumo": "Chamada conjunta CONFAP e CDTI 2026-2027. A página não detalha o que financia nem para quem.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/114/chamada-confap-cdti-2026-2027",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Consta como finalizado na página.",
+      "id": "4a4aecb4dc61",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
+    },
+    {
       "titulo": "Chamada Interna nº 02 para Projetos de Alto Impacto em Economia Circular – Petrobras",
       "resumo": "Mobiliza Unidades Embrapii e empresas para projetos de PD&I em economia circular de estruturas submarinas demandados pela Petrobras, em Alianças de ao menos duas Unidades e uma empresa ou startup.",
       "prazo": null,
@@ -1715,23 +1783,6 @@
       "fonte_nome": "EMBRAPII",
       "categoria": "inovacao",
       "primeiro_visto": "2026-12-19T11:20:09-03:00"
-    },
-    {
-      "titulo": "Chamada MCI – Mobility CONFAP Italy 2026",
-      "resumo": "Chamada de mobilidade CONFAP com a Itália. O resultado final já foi publicado no DODF de 16/12/2026.",
-      "prazo": null,
-      "valor": null,
-      "link": "https://www.fap.df.gov.br/documents/d/fap/sei_216532652_chamada_publica_69-pdf",
-      "documentos": [],
-      "aberto": false,
-      "relevancia": "baixa",
-      "perfis": [],
-      "motivo": "Baixa porque já está encerrada, com resultados preliminar e final publicados.",
-      "id": "677243468c94",
-      "fonte": "fapdf-internacional",
-      "fonte_nome": "FAPDF (chamadas internacionais)",
-      "categoria": "fap",
-      "primeiro_visto": "2026-12-15T02:19:58-03:00"
     },
     {
       "titulo": "Chamada Pública Bilateral Finep-CDTI (Brasil-Espanha)",
@@ -1848,6 +1899,57 @@
       "primeiro_visto": "2026-12-18T12:07:11-03:00"
     },
     {
+      "titulo": "Chamada Transnacional Conjunta - FOREST 2026",
+      "resumo": "Chamada transnacional conjunta FOREST 2026. A página não detalha o que financia nem para quem.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/119/chamada-transnacional-conjunta-forest-2026",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Consta como finalizado na página.",
+      "id": "fc973679a350",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
+    },
+    {
+      "titulo": "Chamada Transnacional Conjunta 2026 - Gestão Sustentável dos Recursos Hídricos (Water4All)",
+      "resumo": "Chamada transnacional Water4All sobre gestão sustentável dos recursos hídricos. A página não detalha público nem valores.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/116/chamada-transnacional-conjunta-2026-gestao-sustentavel-dos-recursos-hidricos-water4all-",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Tema próximo ao do pesquisador, mas consta como finalizado.",
+      "id": "f366a2469d7c",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
+    },
+    {
+      "titulo": "Chamada Transnacional Conjunta Biodiversa+ (BiodivFuture) 2026-2027",
+      "resumo": "Chamada transnacional da Biodiversa+ (BiodivFuture). A página não detalha público nem valores.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/117/chamada-transnacional-conjunta-biodiversa-biodivfuture-2026-2027",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Tema próximo ao do pesquisador, mas consta como finalizado.",
+      "id": "3d0e1408a3c8",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
+    },
+    {
       "titulo": "Chamada colaborativa – 2026",
       "resumo": "Chamada colaborativa do Serrapilheira para 2026. A página não traz público, valor nem prazo.",
       "prazo": null,
@@ -1863,6 +1965,23 @@
       "fonte_nome": "Instituto Serrapilheira",
       "categoria": "inovacao",
       "primeiro_visto": "2026-11-27T15:16:56-03:00"
+    },
+    {
+      "titulo": "Chamada do CONFAP para Apoio Complementar ao MSCA Doctoral Networks 2026",
+      "resumo": "Apoio complementar do CONFAP às redes de doutorado MSCA (Doctoral Networks). A página não detalha público nem valores.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/120/chamada-do-confap-para-apoio-complementar-ao-msca-doctoral-networks-2026",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Consta como finalizado na página.",
+      "id": "e33044aa6da8",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
     },
     {
       "titulo": "Chamada pública conjunta Finep e Rede Eureka 2024 (Globalstars Brasil 2024)",
@@ -2099,6 +2218,23 @@
       "fonte_nome": "Fulbright Brasil",
       "categoria": "internacional",
       "primeiro_visto": "2026-11-20T14:01:51-03:00"
+    },
+    {
+      "titulo": "DAAD - Programa de Auxílio para Doutorandos com Bolsa Nacional 2026",
+      "resumo": "Programa de auxílio do DAAD para doutorandos com bolsa nacional.",
+      "prazo": null,
+      "valor": null,
+      "link": "https://confap.org.br/pt/editais/113/daad-programa-de-auxilio-para-doutorandos-com-bolsa-nacional-2026",
+      "documentos": [],
+      "aberto": false,
+      "relevancia": "baixa",
+      "perfis": [],
+      "motivo": "Voltado a doutorandos e consta como finalizado.",
+      "id": "564d5a9e0e0f",
+      "fonte": "confap",
+      "fonte_nome": "CONFAP (cooperação internacional)",
+      "categoria": "internacional",
+      "primeiro_visto": "2026-12-26T11:59:03-03:00"
     },
     {
       "titulo": "Doutorado sanduíche nos EUA",
@@ -2466,7 +2602,7 @@
       "categoria": "inovacao",
       "primeiro_visto": "2026-10-29T12:18:33-03:00",
       "verificacao_hash": "bbb5158c",
-      "verificado_em": "2026-12-19T11:20:09-03:00",
+      "verificado_em": "2026-12-26T11:59:03-03:00",
       "docs_verificados": [],
       "requisitos": "edital completo não acessível; confira os requisitos no link",
       "avisado": true
